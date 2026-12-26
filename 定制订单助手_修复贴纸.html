@@ -1,0 +1,582 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" type="image/png" href="data:image/png;base64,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"><script>if(document.documentMode||!window.Promise){document.write("<div style=\"padding:40px;font:20px sans-serif\">请用 Microsoft Edge 或 Google Chrome 打开本页面，不支持 IE 浏览器。</div>")}</script><meta name="viewport" content="width=device-width,initial-scale=1"><title>定制订单助手</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 "PingFang SC","Microsoft YaHei",sans-serif;background:#eef1f4;color:#1b2a33}
+input,textarea,select,button{font:inherit;color:inherit;border:1px solid #c3ced6;border-radius:8px;padding:8px 12px;background:#fff}
+input:focus,textarea:focus,select:focus{outline:2px solid #146c74;border-color:transparent}
+button{cursor:pointer;white-space:nowrap}button:hover{border-color:#146c74}button.main,button.on{background:#146c74;border-color:#146c74;color:#fff}button.danger{color:#a32222}
+header{background:#12343b;color:#fff;padding:10px 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}header b{font-size:18px;margin-right:auto}header button,header select,header input{color:#1b2a33}header button.main{background:#e8a33d;border-color:#e8a33d;font-weight:700}
+main{display:grid;grid-template-columns:270px minmax(420px,1fr) 340px;gap:14px;padding:14px;align-items:start}
+section{background:#fff;border-radius:12px;padding:16px;box-shadow:0 1px 3px #0001}h2{font-size:16px;margin:0 0 10px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#list{margin-top:10px;max-height:calc(100vh - 230px);overflow:auto}.item{border:1px solid #dbe3e8;border-radius:10px;padding:8px 10px;margin-bottom:8px;cursor:pointer;overflow-wrap:anywhere}.item.on{border-color:#146c74;background:#e3f1f2;box-shadow:inset 4px 0 #146c74}.item small{display:block;color:#566b77}
+.form{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}.c2{grid-column:span 2}.c3{grid-column:span 3}.c6{grid-column:span 6}
+label{font-size:13px;color:#566b77}label input,label select,label textarea{display:block;width:100%;font-size:18px;color:#1b2a33;margin-top:2px}textarea{width:100%}
+#thumb{display:block;width:100%;height:200px;border:1px dashed #b6c4cd;border-radius:10px;margin:14px 0;cursor:pointer}
+#draw{position:fixed;inset:0;background:#eef1f4;display:none;grid-template-columns:250px 1fr;grid-template-rows:auto 1fr;z-index:5}
+#draw header{grid-column:1/3}#draw header input{width:80px}
+#side{overflow:auto;background:#fff;padding:10px}#shapes{display:grid;grid-template-columns:1fr 1fr;gap:8px}#shapes button{padding:6px;font-size:13px}#shapes svg{display:block;width:100%;height:56px;fill:#e3f1f2;stroke:#12343b;stroke-width:3}
+#work{display:flex;flex-direction:column;gap:8px;padding:10px;min-height:0;min-width:0}#pad{flex:1;min-height:0;width:100%;background:#fff;border:1px solid #9fb0ba;border-radius:8px;touch-action:none;user-select:none;cursor:crosshair}
+#pv{position:fixed;inset:0;background:#000a;display:none;padding:12px;overflow:auto;z-index:9}#pv>section{max-width:760px;margin:auto}#pvbody{zoom:1.4}#pvbody .lab{background:#fff;border:1px dashed #789;margin:8px auto}
+#sheet{display:none}
+.lab{display:flex;flex-direction:column;overflow:hidden;padding:2.5mm;color:#000;line-height:1.25;break-after:page;white-space:pre-wrap;word-break:break-all;font-weight:700}.lab:last-child{break-after:auto}.lab>*{flex:none}.lab>svg{flex:1 1 auto;min-height:28mm;width:100%;height:auto;border:2px solid #000;margin-top:1mm}
+.lab svg text{fill:#000}.lab svg path{stroke:#000}.lab svg :is(line,rect,circle,path,polyline){stroke-width:2.6px;vector-effect:non-scaling-stroke}.lab svg text,.fig svg text{font-weight:700}
+.fig svg :is(line,rect,circle,path,polyline){stroke-width:2.4px;vector-effect:non-scaling-stroke}
+@media(max-width:1100px){main{grid-template-columns:240px 1fr}main>section:last-child{grid-column:1/3}}
+@media(max-width:700px){main{grid-template-columns:1fr}main>section:last-child{grid-column:auto}#draw{grid-template-columns:120px 1fr}#shapes{grid-template-columns:1fr}}
+@media print{@page{size:A4 landscape;margin:8mm}body{background:#fff}#app,#draw,#pv{display:none!important}#sheet{display:block;color:#000;font-weight:600;padding:0 3mm}
+#sheet table{width:100%;border-collapse:collapse;font-size:18px}#sheet h2{font-size:22px}#sheet td,#sheet th{border:1.5px solid #000;padding:5px 7px;white-space:pre-wrap;text-align:left}#sheet th{background:#ddd;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.fig{break-before:page;font-size:22px;white-space:pre-wrap}.fig svg{width:100%;height:140mm;border:1px solid #000;margin-top:6px}}
+
+#draw header{padding:10px 14px}#draw header b{margin:0 auto 0 8px}#back{font-weight:700;font-size:16px}
+.bar{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;background:#fff;padding:8px;border-radius:10px}#tools button{min-width:74px}
+@media print{#draw{display:none!important}}
+
+header{padding:8px 16px}#more{position:relative}#more summary{cursor:pointer;list-style:none;padding:8px 12px;border:1px solid #567;border-radius:8px}#more div{position:absolute;right:0;top:44px;display:flex;flex-direction:column;gap:6px;background:#fff;padding:8px;border-radius:10px;box-shadow:0 6px 20px #0004;z-index:4}
+main{gap:12px;padding:12px;grid-template-columns:260px minmax(480px,1fr) 320px}
+.form{grid-template-columns:repeat(10,minmax(0,1fr));gap:8px 10px}.c2{grid-column:span 2}.c4{grid-column:span 4}.c5{grid-column:span 5}.c10{grid-column:span 10}
+.form h3{grid-column:1/-1;margin:6px 0 0;font-size:14px;color:#146c74;border-bottom:1px solid #dbe3e8;padding-bottom:3px}
+.form input,.form select,.form textarea{padding:6px 10px;font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}.chips button{font-size:12px;padding:2px 8px;border-radius:12px;background:#f0f5f6}
+#thumb{height:130px;margin:10px 0}#actions{position:sticky;bottom:0;background:#fff;padding:8px 0 2px}#sum{margin:10px 0 0;font-size:13px;color:#566b77}#list{margin-top:6px}
+@media(max-width:1200px){main{grid-template-columns:230px 1fr}main>section:last-child{grid-column:1/3}}
+@media(max-width:760px){main{grid-template-columns:1fr}main>section:last-child{grid-column:auto}}
+@media print{#app{display:none!important}}
+#edges:empty{display:none}#edges{padding:3px;max-height:96px;overflow:auto}#edges input{width:96px}#edges label{font-size:14px;display:flex;align-items:center;gap:4px}#edges label input{display:inline-block;font-size:16px;margin:0}
+#dimbar{align-items:center;font-size:13px;color:#566b77}#dimbar button{font-size:13px;padding:3px 12px}#dimbar button.on{background:#146c74;color:#fff}
+#parts .row{background:#f0f5f6;padding:8px;border-radius:10px}#pnames{align-self:end;padding-bottom:6px}
+.pg{width:279mm;height:190mm;display:flex;flex-direction:column;overflow:hidden;break-after:page;color:#000}.pg:last-child{break-after:auto}
+.ph{display:flex;justify-content:space-between;font-size:18px;border-bottom:2px solid #000;margin-bottom:2mm}.prow{flex:none;display:grid;grid-template-rows:100%;gap:3mm;margin-bottom:3mm}
+.card{border:1.5px solid #000;padding:2mm;display:flex;flex-direction:column;overflow:hidden;min-height:0;line-height:1.35;white-space:pre-wrap;word-break:break-all;font-weight:600}.card>*{flex:none}.card>svg{flex:1;min-height:0;width:100%}
+.card svg :is(line,rect,circle,path,polyline){stroke-width:2.4px;vector-effect:non-scaling-stroke}.card svg text{font-weight:700}
+@media print{#sheet tr{break-inside:avoid}}
+.ct{display:flex;align-items:baseline;flex-wrap:wrap;gap:.2em .5em;border-bottom:2px solid #000;padding-bottom:.2em;margin-bottom:.3em}.ct .no{border:2px solid #000;padding:0 .35em;font-weight:800}.ct .nm{font-size:1.2em}.ct .cy{border:1.5px solid #000;border-radius:1em;padding:0 .55em;font-size:.8em}.ct .pr{margin-left:auto;font-weight:700}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:.05em .8em;align-items:baseline}.kv i{font-style:normal;font-weight:600;font-size:.9em;color:#000}.kv b{font-weight:700}
+.pp{width:190mm;height:278mm}.it{overflow:hidden;margin-bottom:2mm}
+.lr{display:grid;grid-template-columns:8mm 26mm 34mm 52mm 24mm 18mm 28mm;align-items:center;height:100%;border-bottom:1.5px solid #000;font-weight:600;line-height:1.15}.lr>*{overflow:hidden;padding:0 1mm;min-width:0;max-height:100%;overflow-wrap:anywhere}.lr i{font-style:normal;border:1px solid #000;border-radius:1em;padding:0 .4em;margin-left:.3em;font-size:.8em}
+.lh{height:7mm!important;background:#ddd;font-size:12px;border-bottom:2px solid #000;margin-bottom:2mm;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.blk{display:grid;grid-template-columns:62mm 1fr;height:100%;border:1.5px solid #000}.bi{padding:2mm;overflow:hidden;border-right:1px solid #000;min-width:0}.bd{padding:1mm;min-width:0;min-height:0}.bd svg{width:100%;height:100%;display:block}
+.bi .ct{display:block}.bi .ct .pr{display:block;margin:.2em 0 0}.bi .ct .no{margin-right:.4em}
+
+body{background:#e9eef2}main{max-width:1640px;margin:0 auto;padding:16px;gap:16px}
+header{padding:10px 20px;position:sticky;top:0;z-index:3}.brand{display:flex;align-items:center;gap:10px;margin-right:0!important}.brand:before{content:"";width:26px;height:26px;border-radius:7px;background:linear-gradient(135deg,#e8a33d,#146c74)}
+header select,header button,#more summary{height:38px;padding:0 14px}#helpbtn{background:transparent;color:#fff;border-color:#567;margin-right:auto}#more summary{display:flex;align-items:center;color:#fff}
+main>section:first-child{position:sticky;top:76px}section{box-shadow:0 1px 2px #0002,0 6px 18px #0001}
+.form input,.form select,.form textarea{background:#fbfcfd;border-color:#cbd6dd}.form input:hover{border-color:#8fb3b7}
+#thumb{background:#fafcfc}#actions{border-top:1px solid #e1e8ec;margin-top:6px;padding-top:10px}
+#msg{display:block;margin-top:8px;color:#2d7a4f}#sum{font-weight:600;color:#33505a}
+.bg{font-size:11px;border:1px solid #c7d2d8;border-radius:10px;padding:0 7px;color:#7a8a94;background:#f4f7f8}.bg.ok{color:#2d7a4f;border-color:#9bd0b3;background:#eaf7ef}
+.warn{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;padding:8px 10px;border-radius:10px;background:#fff4dc;color:#7a4b00;font-size:13px}.warn button{padding:3px 10px;background:#e8a33d;border-color:#e8a33d;color:#fff;font-weight:700}
+#help{position:fixed;inset:0;background:#000a;display:none;align-items:center;justify-content:center;z-index:20}#help>div{background:#fff;border-radius:14px;padding:22px 28px;max-width:560px;line-height:1.8}#help h2{margin:10px 0 2px}#help p,#help ol{margin:4px 0}
+@media print{#help{display:none!important}}
+@media print{#sheet,#sheet *{color:#000!important}.kv i{font-weight:600!important}}
+#sheet svg text,#pvbody svg text{fill:#000!important}#sheet svg [stroke="#b00020"],#pvbody svg [stroke="#b00020"]{stroke:#000!important}#sheet svg [fill="#b00020"],#pvbody svg [fill="#b00020"]{fill:#000!important}
+.lr{border-bottom-width:1.5px}
+#clean{position:fixed;inset:0;background:#000a;display:none;align-items:center;justify-content:center;z-index:20}#clean>div{background:#fff;border-radius:14px;padding:22px 28px;max-width:520px;width:92%;line-height:1.7}#clean h2{margin:0 0 6px}#clean p{margin:8px 0}.chk{display:flex;gap:8px;align-items:center;margin:6px 0;color:#1b2a33;font-size:15px}.chk input{width:auto}.cinfo{background:#f0f5f6;border-radius:10px;padding:8px 12px;font-weight:600}.note{font-size:13px;color:#566b77}
+@media print{#clean{display:none!important}}
+#price,#sofa{position:fixed;inset:0;background:#000a;display:none;align-items:center;justify-content:center;z-index:20}.dlg{background:#fff;border-radius:14px;padding:20px 24px;width:min(980px,94vw);max-height:92vh;overflow:auto;line-height:1.6}.dlg h2{margin:0 0 4px}.dlg h3{margin:12px 0 6px;color:#146c74}.dlg .note{margin:6px 0}
+table.sch{width:100%;border-collapse:collapse;font-size:14px}table.sch th{background:#e8f0f2;text-align:left;padding:6px 8px;font-weight:600}table.sch td{border-bottom:1px solid #e1e8ec;padding:3px}table.sch input{width:100%;padding:5px 7px;font-size:15px}input.n{width:84px;padding:5px 7px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:10px 0}.grid label{font-size:13px;color:#566b77}.grid input{display:block;width:100%;font-size:17px;margin-top:2px}
+.pbox{align-self:end;padding:6px 10px;background:#f0f7f4;border-radius:8px;min-height:44px}.pbox small{display:block;color:#566b77}.pbox .muted{color:#8a98a1}.psum{color:#33505a;font-size:15px}.yen{color:#b4540a}
+@media print{#price,#sofa{display:none!important}}
+.pbox{display:flex;flex-direction:column;justify-content:center}.pbox .big{font-size:22px;font-weight:800;color:#b4540a}.pbox .old{color:#566b77;text-decoration:line-through}
+#pdet{border:1px solid #dbe8e4;border-radius:10px;padding:6px 12px;background:#f7fbf9}#pdet summary{cursor:pointer;font-weight:600;color:#146c74}
+table.steps{width:100%;border-collapse:collapse;margin:6px 0}table.steps td{padding:5px 8px;border-bottom:1px solid #e1e8ec;font-size:14px;vertical-align:top}table.steps .no{width:26px;color:#146c74;font-weight:700}table.steps .nm{width:92px;font-weight:600;white-space:nowrap}table.steps .v{text-align:right;white-space:nowrap;font-weight:700;width:96px}table.steps tr.tot td{background:#fff4e5;font-size:16px;font-weight:800;color:#b4540a}table.steps u{text-decoration:underline dotted;color:#b4540a}
+.scard{border:1px solid #c9d6dc;border-radius:12px;padding:12px 14px;margin:10px 0;background:#fbfdfd}.sh{display:flex;gap:10px;margin-bottom:8px}.sname{flex:1;font-size:17px;font-weight:700}.kwl{display:block;font-size:13px;color:#566b77}.kwl input{display:block;width:100%;margin-top:2px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:10px}.pgrid label{display:flex;flex-direction:column;font-size:12px;color:#566b77;background:#f0f5f6;border-radius:8px;padding:8px 10px}.pgrid label b{font-size:15px;color:#1b2a33}.pgrid input{margin:4px 0;font-size:18px;font-weight:700}.pgrid small,.kwl small{color:#7a8a94;font-size:12px}
+.tr label{font-size:12px;color:#566b77}.tr input,.tr select{display:block;margin-top:2px}@media print{#price table{display:none}}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;border-bottom:2px solid #dbe3e8;margin:10px 0 12px}.tabs button{border:0;border-radius:8px 8px 0 0;background:#eef3f5;padding:8px 16px}.tabs button.on{background:#146c74;color:#fff;font-weight:700}
+#tool{position:fixed;inset:0;background:#000a;display:none;align-items:center;justify-content:center;z-index:20}
+.pdet{border:1px solid #dbe3e8;border-radius:10px;padding:8px 12px;background:#fbfcfd}.pdet summary{cursor:pointer;list-style:none;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}.pdet summary::before{content:"▸";color:#146c74}.pdet[open] summary::before{content:"▾"}.pt{font-weight:700;color:#146c74}
+.pin{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,2fr) auto;gap:10px;margin-top:10px;align-items:end}.pin .pbox{min-height:44px}
+@media print{#tool{display:none!important}}
+#pasteimp{position:fixed;inset:0;background:#000a;display:none;align-items:center;justify-content:center;z-index:20}#pastebox{font:13px/1.4 monospace}
+@media print{#pasteimp{display:none!important}}
+.item .sub{display:flex;gap:8px;align-items:baseline;padding:4px 8px;margin-top:4px;border-radius:7px;cursor:pointer;flex-wrap:wrap}.item .sub:hover{background:#eef5f6}.item .sub.cur{background:#cfe6e8;font-weight:600}.item .sub small{color:#566b77;margin-left:0}.item .sub .bg{margin-left:auto}
+.ct .dt{font-size:.72em;font-weight:600;padding:0 .3em}
+.pg{position:relative}.pf{position:absolute;left:0;right:0;bottom:0;text-align:right;font-size:11px;border-top:1px solid #000;padding-top:1mm}.ph .pd{font-size:20px}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#12343b;color:#fff;padding:12px 20px;border-radius:10px;z-index:30;display:none;box-shadow:0 6px 20px #0005;max-width:90vw}
+@media print{#toast{display:none!important}}
+</style><style id="page"></style></head><body>
+<div id="app"><header><b class="brand">定制订单助手</b><button id="helpbtn" title="使用说明">? 说明</button><select id="fmt"><option value="auto">A4 自动排版</option><option value="100x150">快递贴纸 100×150</option><option value="100x100">贴纸 100×100</option><option value="76x130">贴纸 76×130</option><option value="60x40">小标签 60×40</option></select><select id="scope"><option value="all">当天全部</option><option value="one">只打选中这单</option></select><button id="prev">预览贴纸</button><button class="main" id="print">打印</button><button id="pdfbtn" title="生成带日期文件名的 PDF，发给别人">存为 PDF</button><details id="more"><summary>更多 ▾</summary><div><button id="sumprint">打印当天汇总表</button><button id="toolbtn">算价工具</button><button id="cleanbtn">订单清理</button><button id="csv" title="用 Excel 打开查看，不能再导入软件">导出当天表格（Excel 用）</button><button id="sendday" title="只导出选中日期的订单，生成文件给同事导入">导出当天订单（文件给同事）</button><button id="pastebtn" title="文件打不开时，把文件内容复制粘贴进来">粘贴导入</button><button id="exp">备份全部订单</button><button id="imp">导入订单 / 备份</button></div></details><input type="file" id="file" hidden></header>
+<main><section><div class="row"><input type="date" id="day"><button class="main" id="new">＋ 新订单</button></div><div class="row" style="margin-top:8px"><input id="q" placeholder="搜索历史客户" style="width:100%"></div><div id="bk"></div><div id="sum"></div><div id="list"></div><small id="msg"></small></section>
+<section><h2 id="title"></h2><div class="form"><h3>客户与产品</h3><label class="c3">客户姓名<input data-k="name"></label><label class="c2">城市（大概）<input data-k="city" placeholder="如 杭州"></label><label class="c3">产品<input data-k="product" list="dl-product"></label><label class="c2">数量<input data-k="qty" ></label><h3>尺寸</h3><div class="c10 chips" id="dimbar"></div><label class="c2">长<input data-k="l" inputmode="decimal"></label><label class="c2">宽<input data-k="w" inputmode="decimal"></label><label class="c2">厚<input data-k="h" inputmode="decimal"></label><label class="c2">高<input data-k="hh" inputmode="decimal"></label><label class="c2">直径<input data-k="d" inputmode="decimal"></label><label class="c2">单位<select data-k="unit"><option>cm</option><option>mm</option></select></label><div class="c10" id="extras"></div><h3>面料与颜色</h3><div class="c5"><label class="">面料<input data-k="fabric" list="dl-fabric"></label><div class="chips" id="c-fabric"></div></div><div class="c5"><label class="">颜色 / 色号<input data-k="color" list="dl-color"></label><div class="chips" id="c-color"></div></div><details class="c10 pdet" id="pdet"><summary id="psumm">报价</summary><div class="pin"><label>报价方案<select data-k="sc" id="scsel"></select></label><label>额外加价（元）<input data-k="adds" inputmode="decimal" placeholder="0"></label><div class="pbox" id="pbox"></div><div><button type="button" data-act="tool">算价工具</button></div></div><div id="psteps"></div></details><h3>备注</h3><label class="c10"><textarea rows="2" data-k="note" placeholder="备注（如 拉链位置、拼接要求）"></textarea></label></div><svg id="thumb"></svg><div class="row" id="actions"><button class="main" id="godraw">画图纸</button><button id="copy" title="把这一单原样复制一份">复制本单</button><button id="addsame" title="同一个客户再加一个订单：客户、城市、面料、颜色自动带上">＋ 同客户再加一单</button><button class="danger" id="del" style="margin-left:auto">删除本单</button></div></section>
+<section><h2>发给客户的核对文案</h2><textarea rows="11" id="out"></textarea><button class="main" id="cp">复制文案</button><details style="margin-top:12px"><summary>修改文案模板</summary><textarea rows="11" id="tpl"></textarea><small>可用：{报价} {尺寸} {客户} {产品} {长} {宽} {厚} {高} {单位} {面料} {颜色} {数量} {备注}</small></details></section></main></div>
+<div id="draw"><header><button id="back">← 返回订单</button><b id="who"></b><span>长</span><input data-d="l"><span>宽</span><input data-d="w"><span>直径</span><input data-d="d"><select class="fs"><option value="4">图纸字号：小</option><option value="5.5">图纸字号：中</option><option value="7">图纸字号：大</option><option value="9">图纸字号：特大</option></select><button class="main" id="done">✓ 完成</button></header>
+<div id="side"><h2>常用图形</h2><div id="shapes"></div></div><div id="work"><div class="bar"><div class="row" id="tools"></div><div class="row"><select id="rule"><option value="90">连续画线：横平竖直</option><option value="45">连续画线：允许45°斜边</option><option value="0">连续画线：任意角度</option></select><button id="undo">↶ 撤销</button><button class="danger" id="clear">清空</button></div></div><div class="row" id="words"><input id="text" placeholder="输入标注内容，如 45cm" style="flex:1;min-width:180px"><button data-w="拉链边">拉链边</button><button data-w="开口">开口</button><button data-w="正面">正面</button><button data-w="靠墙">靠墙</button><button data-w="圆角R5">圆角R5</button></div><small id="tip"></small><div class="row" id="edges"></div><svg id="pad" viewBox="0 0 800 520"></svg></div></div>
+<div id="pv"><section><div class="row"><select class="ts"><option value="0.85">订单字号：小</option><option value="1">订单字号：中</option><option value="1.3">订单字号：大</option><option value="1.6">订单字号：特大</option></select><select class="fs"><option value="4">图纸字号：小</option><option value="5.5">图纸字号：中</option><option value="7">图纸字号：大</option><option value="9">图纸字号：特大</option></select><button class="main" id="pvprint">打印</button><button id="pvclose">关闭</button></div><div id="pvbody"></div></section></div>
+<datalist id="dl-product"></datalist><datalist id="dl-fabric"></datalist><datalist id="dl-color"></datalist><div id="help"><div><h2>使用说明</h2><ol><li>选日期，点“＋ 新订单”，填客户、城市、产品、尺寸、面料、颜色。</li><li>异形件点“画图纸”：先在左侧点一个常用图形，或用“连续画线”点出每个角，再填各边尺寸。</li><li>整套分件：点“添加部件”，每个部件单独填尺寸、单独画图。</li><li>顶部选“A4 自动排版”或贴纸尺寸，点“打印”。选“只打选中这单”可只打当前客户。</li><li>在右侧复制核对文案，发给客户确认。</li></ol><h2>快捷键</h2><p>回车：下一项　方向键：在输入框之间移动　Ctrl+Z：撤销画图　Esc：返回订单</p><h2>数据与备份</h2><p>订单只保存在这台电脑上，换电脑或清理浏览器数据前，请点右上角“更多”→“备份全部订单”。</p><button class="main" id="hx">知道了</button></div></div><div id="clean"><div><h2>订单清理</h2>
+<p>保留最近 <select id="cdays"><option value="30">30 天</option><option value="60">60 天</option><option value="90">90 天</option><option value="180">180 天</option><option value="365">1 年</option></select> 的订单，更早的清理掉（按下单日期算）。</p>
+<label class="chk"><input type="checkbox" id="conly"> 只清理已经打印过的订单</label>
+<p id="cinfo" class="cinfo"></p>
+<label class="chk"><input type="checkbox" id="cauto"> 每次打开软件时自动清理（用上面的设置）</label>
+<p class="note">清理前会先把要清理的订单保存成一个文件（在“下载”文件夹里），以后随时可以用“导入”找回。清理后还可以马上撤销一次。</p>
+<div class="row"><button class="main" id="cgo">备份并清理</button><button id="cundo">撤销上次清理</button><button id="cx" style="margin-left:auto">关闭</button></div></div></div>
+<div id="tool"><div class="dlg"><h2>算价工具</h2><div class="tabs" id="tabs"></div>
+<div id="pane-quote"><div class="grid"><label>款式 / 方案<select id="qs"></select></label><label>长（cm）<input id="ql" inputmode="decimal"></label><label>宽（cm）<input id="qw" inputmode="decimal"></label><label>厚（cm）<input id="qh" inputmode="decimal"></label><label>数量<input id="qq" inputmode="decimal"></label><label>额外加价（元）<input id="qa" inputmode="decimal"></label></div>
+<p class="cinfo" id="qout"></p><p class="note" id="qform"></p><div class="row"><button class="main" id="qfill">填入当前订单</button></div></div>
+<div id="pane-sofa"><p class="note">填沙发实测尺寸（cm），自动算出扶手、坐垫、靠背的制作尺寸和参考价；“生成到订单”会把它们作为部件加到当前订单。</p>
+<div class="grid" id="sfin"></div><div class="wrap"><table class="sch"><thead><tr><th>部件<th>长<th>宽<th>厚<th>高<th>数量<th>参考单价</tr></thead><tbody id="sfout"></tbody></table></div>
+<p class="note">坐垫长 = 沙发总长 − 扣减个数 × 扶手厚；坐垫宽 = 总宽 − 靠背厚；扶手长 = 总宽；靠背长 = 坐垫总长。分块时每块长 = 总长 ÷ 块数。原来的表格只扣 1 个扶手厚，如需扣两边，把“扣减个数”改成 2。</p>
+<div class="row"><button class="main" id="sfgo">生成到订单</button></div></div>
+<div id="pane-set"><p class="note">现价 =（长×宽×厚×材料系数÷10000 + 向上取整（长÷100）×加工费）× 倍率 + 固定加价 + 订单里的额外加价；划线价 = 现价 ×（1 + 上浮%）。改任何数字，订单里的报价马上跟着变。“分类”决定它出现在哪个报价页。</p>
+<div class="wrap"><table class="sch"><thead><tr><th>方案名称<th>分类<th>匹配关键词（产品名含这些词时自动选用）<th>材料系数<th>加工费（元/每100cm长）<th>倍率<th>固定加价（元）<th>划线价上浮%<th></tr></thead><tbody id="sch"></tbody></table></div><datalist id="catlist"><option value="飘窗垫"><option value="沙发垫"><option value="其他"></datalist>
+<div class="row" style="margin:8px 0"><button id="schadd">＋ 新增方案</button><button id="schreset">恢复为价格表里的默认方案</button><label class="chk"><input type="checkbox" id="pround"> 报价四舍五入到整数（元）</label></div></div>
+<div class="row" style="margin-top:10px"><button id="tclose" style="margin-left:auto">关闭</button></div></div></div>
+<div id="pasteimp"><div class="dlg" style="max-width:640px"><h2>粘贴导入</h2><p class="note">文件导不进来时用这个办法：用<b>记事本</b>打开订单文件（“订单交接-日期.json”或备份文件），全选（Ctrl+A）、复制（Ctrl+C），粘贴到下面，再点“导入”。</p><textarea id="pastebox" rows="10" placeholder="在这里粘贴订单文件的全部内容"></textarea><div class="row" style="margin-top:8px"><button class="main" id="pastego">导入</button><button id="pastex" style="margin-left:auto">关闭</button></div></div></div><div id="sheet"></div>
+<script>
+const $=s=>document.querySelector(s),KEY='orders-v1';
+let fsize=5.5,tsize=1;try{fsize=+localStorage.getItem('fs-v1')||5.5;tsize=+localStorage.getItem('ts-v1')||1}catch(e){}
+// place each number inside its outline, next to its edge; if it cannot fit, move it out and point back with a leader line
+function segments(v){const segs=[],polys=[];v.querySelectorAll('[data-i]:not(text)').forEach(e=>{let P=[];const n=k=>+e.getAttribute(k);
+if(e.tagName=='line')P=[[n('x1'),n('y1')],[n('x2'),n('y2')]];
+else if(e.tagName=='rect'){const x=n('x'),y=n('y'),X=x+n('width'),Y=y+n('height');P=[[x,y],[X,y],[X,Y],[x,Y],[x,y]]}
+else if(e.tagName=='circle')P=Array.from({length:33},(_,i)=>[n('cx')+n('r')*Math.cos(i*Math.PI/16),n('cy')+n('r')*Math.sin(i*Math.PI/16)]);
+else{const q=(e.getAttribute('points')||e.getAttribute('d')).match(/-?[\d.]+/g).map(Number),m=e.tagName=='path'?Math.min(q.length,6):q.length;for(let i=0;i+1<m;i+=2)P.push([q[i],q[i+1]])}
+for(let i=1;i<P.length;i++)segs.push([P[i-1],P[i]]);
+if(P.length>3&&Math.hypot(P[0][0]-P.at(-1)[0],P[0][1]-P.at(-1)[1])<2)polys.push(P)});return{segs,polys}}
+function hits([[x1,y1],[x2,y2]],r){let a=0,b=1;const dx=x2-x1,dy=y2-y1;for(const[p,q]of[[-dx,x1-r[0]],[dx,r[2]-x1],[-dy,y1-r[1]],[dy,r[3]-y1]]){if(!p){if(q<0)return false}else{const t=q/p;if(p<0){if(t>a)a=t}else if(t<b)b=t;if(a>b)return false}}return true}
+function unclash(v){v.querySelectorAll('.bx').forEach(x=>x.remove());const{segs,polys}=segments(v),done=[];
+v.querySelectorAll('text[data-at]').forEach(t=>{const[ax,ay,nx,ny,ox,oy]=t.dataset.at.split(',').map(Number),f=+t.getAttribute('font-size'),m=t.getBBox(),w=m.width,h=m.height*.85;
+const rect=(x,y)=>[x-w/2-3,y-h/2-2,x+w/2+3,y+h/2+2];
+const free=r=>!segs.some(q=>hits(q,r))&&!done.some(d=>r[0]<d[2]+14&&d[0]<r[2]+14&&r[1]<d[3]+6&&d[1]<r[3]+6);
+const within=r=>polys.some(P=>[[r[0],r[1]],[r[2],r[1]],[r[2],r[3]],[r[0],r[3]]].every(([x,y])=>inside(x,y,P)));
+const put=(x,y)=>{t.setAttribute('x',x);t.setAttribute('y',y+f*.35)};
+let c,leader=false;
+if(ox||oy){const b=t.getBBox();c=[b.x+w/2,b.y+b.height/2];leader=Math.hypot(c[0]-ax,c[1]-ay)>w}
+else if(nx||ny){const k=Math.abs(nx)*w/2+Math.abs(ny)*h/2+8,at=(side,far,along)=>[ax+side*nx*(k+far)-ny*along,ay+side*ny*(k+far)+nx*along],tries=[];
+for(const g of[0,w*.4,-w*.4])tries.push([at(-1,0,g),true,false]);tries.push([at(1,0,0),false,false]);
+for(let i=1;i<=6;i++)for(const g of[0,w*.7,-w*.7])tries.push([at(1,i*h*.9,g),false,true]);
+const hit=tries.find(([p,in_])=>{const r=rect(...p);return free(r)&&(!in_||within(r))})||[at(1,h*5,0),false,true];c=hit[0];leader=hit[2];put(...c)}
+else{const b=t.getBBox();c=[b.x+w/2,b.y+b.height/2]}
+done.push(rect(...c));
+if(leader){const r=rect(...c),ex=Math.max(r[0],Math.min(ax,r[2])),ey=Math.max(r[1],Math.min(ay,r[3]));t.insertAdjacentHTML('beforebegin',`<line class="bx" x1="${ax}" y1="${ay}" x2="${ex}" y2="${ey}" stroke="${t.getAttribute('fill')}" style="stroke-width:1px" pointer-events="none"/><circle class="bx" cx="${ax}" cy="${ay}" r="3" fill="${t.getAttribute('fill')}" stroke="none" style="stroke-width:0" pointer-events="none"/>`)}})}
+function frame(){}
+function sizeText(v,W,H,mm){let vb=v.viewBox.baseVal;for(let n=0;n<4;n++){const f=mm/Math.min(W/vb.width,H/vb.height);v.querySelectorAll('text').forEach(t=>{t.setAttribute('font-size',f);t.setAttribute('stroke-width',f/5);if(t.dataset.at){const[x,y]=spot(t.dataset.at.split(',').map(Number),t.textContent,f);t.setAttribute('x',x);t.setAttribute('y',y)}});unclash(v);const b=v.getBBox(),w=Math.max(b.width+20,320),h=Math.max(b.height+20,180);v.setAttribute('viewBox',[b.x+b.width/2-w/2,b.y+b.height/2-h/2,w,h].join(' '));vb=v.viewBox.baseVal}frame(v)}
+const T={path:['连续画线','依次点每个角；点回起点自动闭合，再点一次最后一个点则结束'],line:['直线','按住拖动画线，端点自动对齐格子，接近水平或垂直会自动拉直'],rect:['矩形','按住从一角拖到对角'],circle:['圆','按住从圆心向外拖'],arc:['弧线','先拖出弧的两个端点，再点一下弧要经过的位置'],free:['手绘','按住随意画'],dim:['尺寸标注','先在输入框填尺寸，再从起点拖到终点'],text:['文字','先在输入框填文字，再点图纸放置'],erase:['擦除','点击要删掉的线条或文字']};
+let list=[],cur,tool='path',draft=null,arc=null,canSave=true,arm='';
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const say=t=>$('#msg').textContent=t;
+try{list=JSON.parse(localStorage.getItem(KEY))||[]}catch(e){canSave=false;say('无法读取本机数据')}
+function save(touch){if(touch!==false&&typeof cur!=='undefined'&&cur&&list.includes(cur))setOf(cur).forEach(o=>o.ut=Date.now());if(!canSave)return;try{const str=JSON.stringify(list);localStorage.setItem(KEY,str);say(str.length>4e6?'⚠ 保存空间快满了，请先备份，再用“订单清理”清掉旧订单':'✓ 已自动保存 '+new Date().toTimeString().slice(0,5))}catch(e){say('保存失败，请立即备份导出')}}
+const today=()=>{const d=new Date();return new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10)};
+function blank(){return{id:Date.now()+''+Math.random().toString(36).slice(2,6),date:$('#day').value||today(),unit:'cm',qty:'1',shapes:[]}}
+function shape(s,i){const a=`data-i="${i}" fill="none" stroke="#111" stroke-width="2.5" pointer-events="stroke"`,[x,y,X,Y]=s.p||[];
+const txt=(ax,ay,nx,ny,t)=>{const o=s.o||[0,0],at=[ax,ay,nx,ny,...o],[tx,ty]=spot(at,t,fsize*6);return`<text data-at="${at}" data-i="${i}" x="${tx}" y="${ty}" font-size="${fsize*6}" text-anchor="middle" fill="#b00020" stroke="#fff" stroke-width="4" paint-order="stroke">${esc(t)}</text>`};
+if(s.t=='line')return`<line ${a} x1="${x}" y1="${y}" x2="${X}" y2="${Y}"/>`;
+if(s.t=='rect')return`<rect ${a} x="${Math.min(x,X)}" y="${Math.min(y,Y)}" width="${Math.abs(X-x)}" height="${Math.abs(Y-y)}"/>`;
+if(s.t=='circle')return`<circle ${a} cx="${x}" cy="${y}" r="${Math.hypot(X-x,Y-y)}"/>`;
+if(s.t=='arc')return`<path ${a} d="M${x} ${y}Q${s.c[0]} ${s.c[1]} ${X} ${Y}"/>`;
+if(s.t=='free')return`<polyline ${a} points="${s.p.join(' ')}"/>`;
+if(s.t=='text')return s.n?txt(...s.a,...s.n,s.v):txt(x,y,0,0,s.v);
+const g=Math.atan2(Y-y,X-x),dx=-Math.sin(g)*7,dy=Math.cos(g)*7;
+return`<path data-i="${i}" stroke="#b00020" stroke-width="1.5" d="M${x} ${y}L${X} ${Y}M${x-dx} ${y-dy}l${2*dx} ${2*dy}M${X-dx} ${Y-dy}l${2*dx} ${2*dy}"/>`+txt((x+X)/2,(y+Y)/2,...(u=>u*(((x+X)/2-400)*-Math.sin(g)+((y+Y)/2-240)*Math.cos(g))<0?[Math.sin(g),-Math.cos(g)]:[-Math.sin(g),Math.cos(g)])(1),s.v)}
+// label centre sits clear of its line: half the text size along the line's normal, plus a gap
+function spot([ax,ay,nx,ny,ox,oy],t,f){const w=[...String(t)].reduce((n,c)=>n+(c.charCodeAt(0)>255?1:.62),0)*f,k=nx||ny?f*.3+Math.abs(nx)*w/2+Math.abs(ny)*f*.55:0;return[+ax+nx*k+ +ox,+ay+ny*k+ +oy+f*.35]}
+function draw(){if(!cur)return;const all=cur.shapes.concat(draft||arc||[]);
+$('#pad').innerHTML='<defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#d5e3ee"/></pattern></defs><rect width="800" height="520" fill="url(#g)"/>'+all.map(shape).join('')}
+function pick(t){tool=t;$('#words').style.display=t=='dim'||t=='text'?'flex':'none';draft=arc=null;$('#tip').textContent=T[t][1];$('#tools').innerHTML=Object.keys(T).map(k=>`<button data-t="${k}" class="${k==t?'on':''}">${{path:'⬠',line:'╱',rect:'▭',circle:'○',arc:'◠',free:'✎',dim:'↔',text:'T',erase:'⌫'}[k]} ${T[k][0]}</button>`).join('');draw()}
+function pos(e,snap=true){const m=$('#pad').getScreenCTM().inverse(),p=new DOMPoint(e.clientX,e.clientY).matrixTransform(m),f=v=>snap?Math.round(v/10)*10:Math.round(v);return[f(p.x),f(p.y)]}
+function push(s){cur.shapes.push(s);draft=arc=null;draw();save()}
+const pad=$('#pad');
+pad.onpointerdown=e=>{
+if(tool=='erase'){const i=e.target.dataset.i;if(i!==undefined){cur.shapes.splice(+i,1);draw();save()}return}
+const p=pos(e,tool!='free'),v=$('#text').value.trim();
+if(arc){const[x,y,X,Y]=arc.p;arc.c=[2*p[0]-(x+X)/2,2*p[1]-(y+Y)/2];return push(arc)}
+if((tool=='text'||tool=='dim')&&!v){$('#tip').textContent='请先在“标注内容”框里填写';$('#text').focus();return}
+if(tool=='text')return push({t:'text',p,v});
+pad.setPointerCapture(e.pointerId);draft={t:tool,p:tool=='free'?p:[...p,...p],v,c:p}};
+pad.onpointermove=e=>{if(!draft)return;let[x,y]=pos(e,tool!='free');
+if(tool=='free')draft.p.push(x,y);else{const[a,b]=draft.p;if(tool=='line'||tool=='dim'){if(Math.abs(x-a)<Math.abs(y-b)*.08)x=a;if(Math.abs(y-b)<Math.abs(x-a)*.08)y=b}draft.p=[a,b,x,y];draft.c=[(a+x)/2,(b+y)/2]}draw()};
+pad.onpointerup=()=>{if(!draft)return;const s=draft,[x,y]=s.p,n=s.p.length;draft=null;
+if(n<4||(s.t!='free'&&x==s.p[2]&&y==s.p[3]))return draw();
+if(s.t=='arc'){arc=s;draw()}else push(s)};
+pad.onpointercancel=()=>{draft=null;draw()};
+$('#tools').onclick=e=>e.target.dataset.t&&pick(e.target.dataset.t);
+function twice(btn,label,fn){btn.onclick=()=>{if(arm==btn.id){arm='';btn.textContent=label;fn()}else{arm=btn.id;btn.textContent='再点一次确认';setTimeout(()=>{arm='';btn.textContent=label},3000)}}}
+
+const $$=s=>document.querySelectorAll(s);
+const F={name:'客户',city:'城市',product:'产品',l:'长',w:'宽',h:'厚',hh:'高',d:'直径',unit:'单位',qty:'数量',fabric:'面料',color:'颜色',note:'备注'};
+const DIM=['l','w','h','hh','d'],C={name:'客户',city:'城市',product:'产品',size:'尺寸',qty:'数量',fabric:'面料',color:'颜色',note:'备注'};
+const active=o=>o.dims||(o.hh?['l','w','h','hh']:['l','w','h']);
+const dimsOf=o=>active(o).map(k=>[F[k],o[k]]).concat((o.extra||[]).filter(x=>x.n||x.v).map(x=>[x.n||'尺寸',x.v]));
+const sizeStr=o=>{const a=dimsOf(o).filter(x=>x[1]);return a.length?a.map(x=>x.join(' ')).join('　')+' '+o.unit:''};
+const val=(o,k)=>k=='size'?sizeStr(o):k=='product'?prod(o):o[k];
+let conf={};try{conf=JSON.parse(localStorage.getItem('dims-v1'))||{}}catch(e){}
+function remember(){if(!cur.product)return;conf[cur.product]={dims:active(cur),extra:(cur.extra||[]).map(x=>x.n)};try{localStorage.setItem('dims-v1',JSON.stringify(conf))}catch(e){}}
+function dimUI(){const on=active(cur);$('#dimbar').innerHTML='本单需要：'+DIM.map(k=>`<button data-t2="${k}" class="${on.includes(k)?'on':''}">${F[k]}</button>`).join('')+'<button data-add="1">＋ 自定义尺寸</button><button data-act="sofa" style="margin-left:auto">沙发尺寸计算器</button>';
+DIM.forEach(k=>$(`[data-k=${k}]`).closest('label').style.display=on.includes(k)?'':'none');
+$('#extras').innerHTML=(cur.extra||[]).map((x,i)=>`<div class="row" style="margin-bottom:6px"><input data-xn="${i}" value="${esc(x.n)}" placeholder="尺寸名称，如 靠背高"><input data-xv="${i}" value="${esc(x.v)}" placeholder="数值"><button data-rm="${i}">移除</button></div>`).join('')}
+$('.form').addEventListener('click',e=>{const d=e.target.dataset;if(d.t2){const on=active(cur);cur.dims=DIM.filter(k=>k==d.t2?!on.includes(k):on.includes(k))}else if(d.add){(cur.extra=cur.extra||[]).push({n:'',v:''})}else if(d.rm!==undefined)cur.extra.splice(+d.rm,1);else return;remember();save();dimUI();side();if(d.add)$(`[data-xn="${cur.extra.length-1}"]`).focus()});
+$('#extras').oninput=e=>{const d=e.target.dataset,n=d.xn!==undefined;cur.extra[n?d.xn:d.xv][n?'n':'v']=e.target.value;if(n)remember();save();side()};
+$('[data-k=product]').addEventListener('change',()=>{const c=conf[cur.product];if(!c||DIM.some(k=>cur[k])||(cur.extra||[]).some(x=>x.v))return;cur.dims=[...c.dims];cur.extra=c.extra.map(n=>({n,v:''}));save();dimUI();side()});
+const filled=o=>o.part||(o.extra||[]).some(x=>x.v)||['name','product','l','w','h','hh','d','fabric','color','note'].some(k=>o[k])||o.shapes.length;
+function shown(){const q=$('#q').value.trim();return list.filter(o=>q?(o.name||'').includes(q):o.date==$('#day').value).sort((a,b)=>(sid(a)+a.id)<(sid(b)+b.id)?-1:1)}
+function side(){const r=shown();$('#sum').textContent=`${$('#q').value?'搜索到':'当天'} ${r.filter(filled).length} 单 · ${r.filter(filled).reduce((n,o)=>n+(+o.qty||0),0)} 件`;$('#list').innerHTML=shown().map((o,i)=>`<div class="item ${o===cur?'on':''}" data-id="${esc(o.id)}"><b>${i+1}. ${esc(o.name||'未填客户')}</b>${o.city?' · '+esc(o.city):''} ${esc(o.product)}<small>${esc(sizeStr(o))}　${esc(o.fabric)} ${esc(o.color)}</small><small>${$('#q').value?esc(o.date)+'　':''}${o.shapes.length?'✔ 有图纸':''}</small></div>`).join('')||'<small>这一天还没有订单</small>';
+$('#title').textContent=cur.name?cur.name+' 的订单':'新订单';
+$('#out').value=$('#tpl').value.split('\n').filter(x=>cur.hh||!x.includes('{高}')).join('\n').replace(/\{(.+?)\}/g,(m,n)=>{if(n=='尺寸')return dimsOf(cur).map(([a,v])=>a+'：'+(v?v+cur.unit:'（未填）')).join('\n');const k=n=='单位'?'unit':Object.keys(F).find(k=>F[k]==n);return k?cur[k]||'（未填）':m})}
+function thumb(){const t=$('#thumb');t.setAttribute('viewBox',cur.shapes.length?box(cur.shapes):'0 0 400 100');t.innerHTML=cur.shapes.length?cur.shapes.map(shape).join(''):'<text x="200" y="55" text-anchor="middle" font-size="12" fill="#789">异形件点这里画图纸</text>';if(cur.shapes.length){unclash(t);frame(t);const b=t.getBBox();if(b.width)t.setAttribute('viewBox',[b.x-10,b.y-10,b.width+20,b.height+20].join(' '))}}
+function show(o){cur=o;draft=arc=null;$$('[data-k]').forEach(e=>e.value=o[e.dataset.k]??'');['product','fabric','color'].forEach(k=>$('#dl-'+k).innerHTML=[...new Set(list.map(o=>o[k]).filter(Boolean))].map(v=>`<option value="${esc(v)}">`).join(''));chips();dimUI();side();thumb()}
+function add(o){$('#q').value='';o=o||blank();list.push(o);save();show(o);$('[data-k=name]').focus()}
+function pickDay(){const r=shown();r.length?show(r[r.length-1]):$('#q').value?side():add()}
+$$('[data-k]').forEach(e=>{e.oninput=()=>{cur[e.dataset.k]=e.value;if(['l','w','d','unit'].includes(e.dataset.k)){sync(cur);thumb()}save();side()};
+e.onkeydown=v=>{if(v.key!='Enter'||v.isComposing||(e.tagName=='TEXTAREA'&&!v.ctrlKey))return;v.preventDefault();const a=[...$$('[data-k]')].filter(x=>x.offsetParent),n=a[a.indexOf(e)+1];n?n.focus():add()}});
+$('#list').onclick=e=>{const d=e.target.closest('[data-id]');if(d)show(list.find(o=>o.id==d.dataset.id))};
+$('#new').onclick=()=>add();
+$('#addsame').onclick=()=>{const o={...blank(),name:cur.name,city:cur.city,fabric:cur.fabric,color:cur.color,unit:cur.unit,date:cur.date,product:''};$('#q').value='';list.push(o);save();show(o);$('[data-k=product]').focus()};
+$('#copy').onclick=()=>{const k=blank().id,c=setOf(cur).map((o,n)=>({...JSON.parse(JSON.stringify(o)),id:k+n,set:k+0,date:blank().date}));list.push(...c);$('#q').value='';save();show(c[0])};
+twice($('#del'),'删除本单',()=>{const k=sid(cur);list=list.filter(o=>sid(o)!=k);save();pickDay()});
+$('#day').onchange=()=>{$('#q').value='';pickDay()};$('#q').oninput=()=>{const r=shown();r.length?show(r[0]):side()};
+function openDraw(){$('#who').textContent=(cur.name||'未填客户')+' 的图纸';$$('[data-d]').forEach(i=>i.value=cur[i.dataset.d]??'');$('#draw').style.display='grid';$$('[data-d]').forEach(i=>{const h=active(cur).includes(i.dataset.d)?'':'none';i.style.display=i.previousElementSibling.style.display=h});pick(tool)}
+$('#godraw').onclick=$('#thumb').onclick=openDraw;
+$('#back').onclick=$('#done').onclick=()=>{$('#draw').style.display='none';draft=arc=null;show(cur)};
+$$('[data-d]').forEach(i=>i.oninput=()=>{cur[i.dataset.d]=i.value;if(last)make(last);else{sync(cur);draw()}save()});
+function sync(o){o.shapes.forEach(s=>{if(s.g!='tpl'||(s.t!='dim'&&s.t!='text'))return;const v=s.v.startsWith('直径')?o.d||o.l:(s.t=='dim'?s.p[1]==s.p[3]:s.n[1])?o.l:o.w;s.v=(s.v.startsWith('直径')?'直径 ':'')+(v||'?')+o.unit})}
+function chips(){['fabric','color'].forEach(k=>{const n={};list.forEach(o=>o[k]&&(n[o[k]]=(n[o[k]]||0)+1));$('#c-'+k).innerHTML=Object.keys(n).sort((a,b)=>n[b]-n[a]).slice(0,6).map(v=>`<button data-c="${k}" data-v="${esc(v)}">${esc(v)}</button>`).join('')})}
+$('.form').addEventListener('click',e=>{const{c,v}=e.target.dataset;if(!c)return;cur[c]=v;$(`[data-k=${c}]`).value=v;save();side()});
+document.addEventListener('click',e=>{if(!e.target.closest('#more summary'))$('#more').open=false});
+// shapes: outlines in a 0..1 box
+const arcPts=(cx,cy,rx,ry,a,b)=>Array.from({length:25},(_,i)=>{const t=(a+(b-a)*i/24)*Math.PI/180;return[cx+rx*Math.cos(t),cy+ry*Math.sin(t)]});
+const poly=t=>t.split(' ').map(p=>p.split(',').map(Number));
+const S={长方形:poly('0,0 1,0 1,1 0,1'),圆角矩形:[...arcPts(.85,.18,.15,.18,-90,0),...arcPts(.85,.82,.15,.18,0,90),...arcPts(.15,.82,.15,.18,90,180),...arcPts(.15,.18,.15,.18,180,270)],
+圆形:arcPts(.5,.5,.5,.5,0,360),椭圆:arcPts(.5,.5,.5,.5,0,360),半圆:arcPts(.5,1,.5,1,180,360),拱形:[[0,1],...arcPts(.5,.45,.5,.45,180,360),[1,1]],
+梯形:poly('.22,0 .78,0 1,1 0,1'),直角梯形:poly('0,0 .65,0 1,1 0,1'),三角形:poly('.5,0 1,1 0,1'),直角三角形:poly('0,0 1,1 0,1'),
+L形左:poly('0,0 .45,0 .45,.5 1,.5 1,1 0,1'),L形右:poly('.55,0 1,0 1,1 0,1 0,.5 .55,.5'),凹形:poly('0,0 .3,0 .3,.5 .7,.5 .7,0 1,0 1,1 0,1'),凸形:poly('.3,0 .7,0 .7,.4 1,.4 1,1 0,1 0,.4 .3,.4'),
+单切角:poly('0,0 .75,0 1,.3 1,1 0,1'),双切角:poly('.2,0 .8,0 1,.3 1,1 0,1 0,.3'),六边形:poly('.2,0 .8,0 1,.5 .8,1 .2,1 0,.5'),圆头长条:[...arcPts(.8,.5,.2,.5,-90,90),...arcPts(.2,.5,.2,.5,90,270)]};
+let last='';
+$('#shapes').innerHTML=Object.entries(S).map(([n,p])=>{const w=n=='圆形'?50:90;return`<button data-s="${n}"><svg viewBox="-4 -4 ${w+8} 58"><polygon points="${p.map(([x,y])=>x*w+','+y*50).join(' ')}"/></svg>${n}</button>`}).join('');
+function make(n){const round=n=='圆形',L=parseFloat(round&&cur.d||cur.l)||0,W=round?L:parseFloat(cur.w)||0,r=L&&W?L/W:round?1:1.6;
+const a=Math.max(120,Math.min(540,340*r)),b=Math.max(90,Math.min(340,a/r)),x=Math.round(400-a/2),y=Math.round(240-b/2),g='tpl';
+const p=S[n].concat([S[n][0]]).flatMap(([u,v])=>[Math.round(x+u*a),Math.round(y+v*b)]);
+cur.shapes=cur.shapes.filter(s=>s.g!=g);cur.shapes.push({t:'free',p,g});
+const lab=(a,n,v)=>cur.shapes.push({t:'text',g,p:a,a,n,v});
+if(L)lab([x+a/2,y+b],[0,1],(round?'直径 ':'')+L+cur.unit);
+if(W&&!round)lab([x,y+b/2],[-1,0],W+cur.unit);
+last=n;$$('[data-s]').forEach(e=>e.className=e.dataset.s==n?'on':'');draw();save();
+$('#tip').textContent=L&&(W||round)?'已标外框尺寸；其他边用“尺寸标注”补充':'在上方填长和宽，会自动标尺寸'}
+$('#shapes').onclick=e=>{const b=e.target.closest('[data-s]');if(b)make(b.dataset.s)};
+$('#undo').onclick=()=>{if(arc)arc=null;else{const g=cur.shapes.pop()?.g;while(g&&cur.shapes.at(-1)?.g==g)cur.shapes.pop()}last='';draw();save()};
+twice($('#clear'),'清空',()=>{cur.shapes=[];draft=arc=null;last='';draw();save()});
+$('#godraw').addEventListener('click',()=>{last='';$$('[data-s]').forEach(e=>e.className='')});
+$$('[data-w]').forEach(b=>b.onclick=()=>{$('#text').value=b.dataset.w;$('#tip').textContent=tool=='dim'?'在图上拖动放置':'在图上点一下放置'});
+onkeydown=e=>{if($('#draw').style.display!='grid'||e.target.tagName=='INPUT')return;if((e.ctrlKey||e.metaKey)&&e.key=='z'){e.preventDefault();$('#undo').click()}else if(e.key=='Escape')$('#done').click()};
+function box(a){const x=[],y=[];for(const s of a){const p=s.p;if(s.t=='circle'){const r=Math.hypot(p[2]-p[0],p[3]-p[1]);x.push(p[0]-r,p[0]+r);y.push(p[1]-r,p[1]+r)}else{for(let i=0;i<p.length;i+=2){x.push(p[i]);y.push(p[i+1])}if(s.t=='arc'){x.push(s.c[0]);y.push(s.c[1]);const r=Math.hypot(s.c[0]-p[0],s.c[1]-p[1]);x.push(s.c[0]-r,s.c[0]+r);y.push(s.c[1]-r,s.c[1]+r)}if(s.v){const w=s.v.length*10,cx=s.t=='text'?p[0]:(p[0]+p[2])/2,cy=s.t=='text'?p[1]:(p[1]+p[3])/2;x.push(cx-w,cx+w);y.push(cy-26,cy+8)}}}
+const pad=28;const l=Math.min(...x)-pad,t=Math.min(...y)-pad,w=Math.max(Math.max(...x)+pad-l,320),h=Math.max(Math.max(...y)+pad-t,180);return[l,t,w,h].join(' ')}
+function labels(r,w,h){cutList=[];const small=h<60;
+$('#page').textContent=`@media print{@page{size:${w}mm ${h}mm;margin:0}#sheet{padding:0}}`;
+$('#sheet').innerHTML=r.map(([o,n])=>`<div class="lab" data-n="${n}" style="width:${w}mm;height:${h-1}mm;font-size:${(small?14:18)*tsize}px${small?';padding:1.5mm':''}">${head(o,n)}${kv(o)}${o.shapes.length?`<svg viewBox="${box(o.shapes)}" preserveAspectRatio="xMidYMid meet">${o.shapes.map(shape).join('')}</svg>`:''}</div>`).join('');
+const el=$('#sheet');el.style.cssText='display:block;position:absolute;left:-9999px';
+el.querySelectorAll('.lab').forEach(d=>{
+  const v=d.querySelector('svg');
+  // 有图形时，如果空间不够就拆成两页：第一页文字，第二页完整图形（避免异形被裁切）
+  if(v && (d.scrollHeight > d.clientHeight + 2 || v.clientHeight < d.clientHeight * 0.40)){
+    const p = d.cloneNode(false);
+    // 保留序号信息在图形页顶部
+    const headClone = d.querySelector('.ct');
+    if(headClone) p.appendChild(headClone.cloneNode(true));
+    p.appendChild(v);
+    d.after(p);
+  }
+  let f = parseFloat(d.style.fontSize) || (small ? 14 : 18);
+  while(f > (small ? 10 : 11) && d.scrollHeight > d.clientHeight + 1) d.style.fontSize = (--f) + 'px';
+  if(d.scrollHeight > d.clientHeight + 1) cutList.push(d.dataset.n);
+  if(v){
+    const cw = Math.max(v.clientWidth || 100, 60);
+    const ch = Math.max(v.clientHeight || 50, 45);
+    sizeText(v, cw * 25.4/96, ch * 25.4/96, fsize);
+  }
+});
+el.style.cssText=''}
+const head=(x,n)=>`<div class="ct"><span class="no">${n}</span><b class="nm">${esc(x.name||'未填客户')}</b>${x.city?`<span class="cy">${esc(x.city)}</span>`:''}<span class="dt">${esc(x.date||'')}</span><span class="pr">${esc(prod(x))} ×${esc(x.qty)}</span></div>`;
+const kv=x=>`<div class="kv"><i>尺寸</i><b>${esc(sizeStr(x))||'　'}</b><i>面料</i><b>${esc(x.fabric)}</b><i>颜色</i><b>${esc(x.color)}</b>${x.note?`<i>备注</i><b>${esc(x.note)}</b>`:''}</div>`;
+// A4 portrait, top to bottom in entry order: orders without a drawing take one line, orders with one get a block (text left, drawing right)
+let cutList=[];
+function pages(r){cutList=[];const MAX=252,GAP=2,RH=9,BH=52;
+const row=(x)=>`<div class="lr" data-n="${num(x,r)}"><b>${num(x,r)}</b><span><b>${esc(x.name||'未填客户')}</b>${x.city?`<i>${esc(x.city)}</i>`:''}</span><span>${esc(prod(x))} ×${esc(x.qty)}</span><span>${esc(sizeStr(x))}</span><span>${esc(x.fabric)}</span><span>${esc(x.color)}</span><span>${esc(x.note)}</span></div>`;
+const blk=x=>`<div class="blk" data-n="${num(x,r)}"><div class="bi">${head(x,num(x,r))}${kv(x)}</div><div class="bd"><svg viewBox="${box(x.shapes)}">${x.shapes.map(shape).join('')}</svg></div></div>`;
+const colhead='<div class="lr lh"><b>序号</b><span>客户</span><span>产品</span><span>尺寸</span><span>面料</span><span>颜色</span><span>备注</span></div>';
+// a text line grows taller only when its content really needs more than two lines at a readable size
+const wid=t=>[...String(t||'')].reduce((n,c)=>n+(c.charCodeAt(0)>255?1:.55),0);
+const lines=x=>Math.max(...[[(x.name||'未填客户')+(x.city?'  '+x.city:''),28],[prod(x)+' ×'+x.qty,26],[sizeStr(x),62],[x.fabric,24],[x.color,20],[x.note,27]].map(([t,w])=>Math.ceil(wid(t)/Math.max(1,Math.floor((w-2)/3.4)))));
+const items=r.map(x=>{const n=lines(x);return x.shapes.length?{h:BH,html:blk(x)}:{h:n<=2?RH:n<=3?14:19,html:row(x)}});
+const P=[[]];let used=0;items.forEach(it=>{if(used+it.h>MAX&&used){P.push([]);used=0}P.at(-1).push(it);used+=it.h+GAP});
+const orders=new Set(r.map(ckey)).size,dayTxt=dayLabel(r),now=new Date(),stamp=now.toLocaleDateString('zh-CN')+' '+now.toTimeString().slice(0,5);
+$('#page').textContent='@media print{@page{size:A4 portrait;margin:8mm}#sheet{padding:0}}';
+$('#sheet').innerHTML=P.map((p,i)=>`<div class="pg pp"><div class="ph"><b>生产单</b><b class="pd">${esc(dayTxt)}</b><span>共 ${orders} 位客户 · ${r.length} 单　第 ${i+1}/${P.length} 页</span></div>${colhead}${p.map(it=>`<div class="it" style="height:${it.h}mm">${it.html}</div>`).join('')}<div class="pf">${esc(dayTxt)} 生产单　·　打印时间 ${stamp}　·　定制订单助手</div></div>`).join('');
+const el=$('#sheet');el.style.cssText='display:block;position:absolute;left:-9999px';
+el.querySelectorAll('.lr:not(.lh)').forEach(d=>{d.style.fontSize='15px';let cut=false;[...d.children].forEach(c=>{let f=15;const over=()=>c.scrollHeight>c.clientHeight+1||c.scrollWidth>c.clientWidth+1;while(f>12&&over())c.style.fontSize=--f+'px';if(over())cut=true});if(cut)cutList.push(d.dataset.n)});
+el.querySelectorAll('.blk').forEach(d=>{const bi=d.querySelector('.bi'),v=d.querySelector('svg');let f=17;bi.style.fontSize=f+'px';while(f>12&&bi.scrollHeight>bi.clientHeight+1)bi.style.fontSize=--f+'px';if(bi.scrollHeight>bi.clientHeight+1)cutList.push(d.dataset.n);sizeText(v,v.clientWidth*25.4/96,v.clientHeight*25.4/96,fsize)});
+el.style.cssText=''}
+function sheet(){const all=groupCust(shown().filter(filled)),r=$('#scope').value=='one'?all.filter(o=>ckey(o)==ckey(cur)):all,f=summary?'a4':$('#fmt').value;
+if(f=='auto')return pages(r);
+if(f!='a4')return labels(r.map(o=>[o,num(o,all)]),...f.split('x').map(Number));
+$('#page').textContent='';const K=Object.keys(C),title=$('#q').value?'订单查询':$('#day').value+' 生产单';
+$('#sheet').innerHTML=`<h2>${title}（共 ${new Set(r.map(sid)).size} 单）</h2><table><tr><th>序号${K.map(k=>'<th>'+C[k]).join('')}</tr>${r.map((o,i)=>`<tr><td>${num(o,all)}${K.map(k=>'<td>'+esc(val(o,k))).join('')}</tr>`).join('')}</table>`+r.map((o,i)=>o.shapes.length?`<div class="fig"><b>序号 ${num(o,all)}　${esc(o.name)}${o.city?'（'+esc(o.city)+'）':''}　${esc(prod(o))}</b><br>${esc(sizeStr(o))}　数量 ${esc(o.qty)}　面料 ${esc(o.fabric)}　颜色 ${esc(o.color)}<br>备注：${esc(o.note)}<svg viewBox="${box(o.shapes)}">${o.shapes.map(shape).join('')}</svg></div>`:'').join('');const el=$('#sheet');el.style.cssText='display:block;position:absolute;left:-9999px';el.querySelectorAll('.fig svg').forEach(v=>sizeText(v,270,135,fsize*1.5));el.style.cssText=''}
+let summary=false;onbeforeprint=sheet;onafterprint=()=>summary=false;
+$('#sumprint').onclick=()=>{summary=true;sheet();const t0=document.title;document.title=pdfName();print();document.title=t0};
+$('#print').onclick=()=>{sheet();if(!shown().filter(filled).length||($('#scope').value=='one'&&!custOrders(cur).some(filled)))return say('没有可打印的订单');if(cutList.length&&!confirm('第 '+[...new Set(cutList)].join('、')+' 单内容太长，打印时文字会被截断。\n建议先缩短备注或换大一点的纸。仍要打印吗？'))return;const t0=document.title;document.title=pdfName();print();document.title=t0;(($('#scope').value=='one')?custOrders(cur):shown().filter(filled)).forEach(o=>o.printed=today());save(false);side()};
+function download(text,name){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text]));a.download=name;a.click()}
+$('#csv').onclick=()=>{const q=v=>{v=String(v??'');if(/^[=+\-@]/.test(v))v="'"+v;return'"'+v.replace(/"/g,'""')+'"'};download('\ufeff'+[['日期',...Object.values(C),'报价方案','单价','小计'],...shown().filter(filled).map(o=>{const q=priceOf(o);return[o.date,...Object.keys(C).map(k=>val(o,k)),q.price!=null?q.s.name:'',q.price??'',q.total??'']})].map(x=>x.map(q).join(',')).join('\r\n'),'订单-'+$('#day').value+'.csv')};
+$('#exp').onclick=()=>{download(JSON.stringify([...list,{_meta:true,v:2,schemes,popt,sofa:SF}]),'订单备份-'+today()+'.json');try{localStorage.setItem('last-backup',Date.now())}catch(e){}side()};
+$('#imp').onclick=()=>$('#file').click();
+// robust import: any text encoding, old/new file layouts, never half-fails, always says what happened
+function decodeBuf(buf){let enc='utf-8';if(buf[0]==0xFF&&buf[1]==0xFE)enc='utf-16le';else if(buf[0]==0xFE&&buf[1]==0xFF)enc='utf-16be';
+try{return new TextDecoder(enc,{fatal:true}).decode(buf).replace(/^\ufeff/,'')}catch(e){return new TextDecoder('gbk').decode(buf)}}
+// a transfer that cut the file short still holds complete orders: pull out every whole {...} inside the list
+function salvage(text){const out=[];let i=text.indexOf('[');if(i<0)return out;let depth=0,start=-1,inStr=false,esc=false;
+for(i++;i<text.length;i++){const c=text[i];if(inStr){if(esc)esc=false;else if(c=='\\')esc=true;else if(c=='"')inStr=false;continue}
+if(c=='"'){inStr=true;continue}if(c=='{'){if(!depth)start=i;depth++}else if(c=='}'&&depth){depth--;if(!depth&&start>=0){try{out.push(JSON.parse(text.slice(start,i+1)))}catch(e){}start=-1}}}return out}
+function diagnose(buf,text){const kb=Math.max(1,Math.round(buf.length/1024))+' KB',h=text.trim().slice(0,1);
+if(!buf.length)return '文件是空的（0 字节）。可能发送时没发完整，请让对方重新发一次。';
+if(buf[0]==0x50&&buf[1]==0x4B)return '这是压缩包或 Excel 文件，不是备份文件。请先解压，选里面的 .json 文件。';
+if(h=='<')return '这是网页文件，不是备份。可能是通过链接下载时保存成了网页。';
+if(h=='['||h=='{')return `文件内容不完整（${kb}），可能传输时被截断，里面也没有能救回的订单。请让对方重新发送。`;
+if(/日期|客户|,/.test(text.slice(0,80)))return '这是导出的表格（CSV），不是备份文件。请用“更多”→“备份全部订单”导出的文件。';
+return `文件开头是“${text.trim().slice(0,10)}”，不是备份格式（${kb}）。请选“备份全部订单”导出的 .json 文件。`}
+// accepts old backups too: missing id -> derived from content, missing shapes -> none
+function normOrder(o){if(!o||typeof o!='object'||Array.isArray(o)||o._meta)return null;if(o.id===undefined&&!(o.name||o.fabric||o.l||o.product))return null;
+let id=o.id;if(id===undefined){const t=JSON.stringify(o);let h=5381;for(let i=0;i<t.length;i++)h=(h*33^t.charCodeAt(i))>>>0;id='h'+h}
+return{...o,id:String(id),unit:o.unit=='mm'?'mm':'cm',qty:o.qty??'1',date:/^\d{4}-\d{2}-\d{2}$/.test(o.date)?o.date:today(),shapes:Array.isArray(o.shapes)?o.shapes.filter(q=>q&&typeof q=='object'):[]}}
+// read what the file really holds even if a chat app / editor / web page changed it around the data
+function parseLoose(text){const base=text.replace(/^\ufeff/,''),vers=[base,base.replace(/\u0000+/g,'')];
+const flat=base.replace(/\u0000+/g,'');if(/^\s*</.test(flat))vers.push(flat.replace(/<[^>]+>/g,'').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&amp;/g,'&'));
+vers.push(flat.replace(/[“”]/g,'"').replace(/[‘’]/g,"'"));
+const cut=(t,o,c)=>{const i=t.indexOf(o),j=t.lastIndexOf(c);return i>=0&&j>i?t.slice(i,j+1):null};
+for(const v of vers)for(const t of[v,cut(v,'[',']'),cut(v,'{','}')]){if(!t)continue;try{let x=JSON.parse(t);if(typeof x=='string')x=JSON.parse(x);if(x&&typeof x=='object')return{x}}catch(e){}}return null}
+function tech(buf,text){const hex=[...buf.slice(0,6)].map(b=>b.toString(16).padStart(2,'0')).join(' ');let err='无法识别';try{JSON.parse(text)}catch(e){err=e.message.slice(0,60)}return `大小 ${buf.length} 字节，开头 ${hex}，${err}`}
+async function importBuf(buf){return importText(decodeBuf(buf),buf)}
+$('#file').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{await importBuf(new Uint8Array(await f.arrayBuffer()))}catch(err){say('导入失败：读取文件出错（'+err.message+'）。如果文件在网盘里，请先保存到桌面再导入，或改用“粘贴导入”。')}};
+function importText(text,buf){let x,partial=false;const p=parseLoose(text);
+if(p)x=p.x;else{x=salvage(text).filter(normOrder);partial=x.length>0;if(!partial)return say('导入失败：'+diagnose(buf,text)+'（如果这确实是订单文件，请改用“粘贴导入”；仍不行把这行技术信息发给我：'+tech(buf,text)+'）')}
+const meta=Array.isArray(x)?x.find(o=>o&&o._meta):x,arr=Array.isArray(x)?x:Array.isArray(x&&x.orders)?x.orders:(x&&x.id!==undefined&&Array.isArray(x.shapes)?[x]:null);
+if(!arr)return say('导入失败：文件里没有找到订单。请确认选的是“备份全部订单”导出的文件，而不是导出的表格。');
+const idx=new Map(list.map((o,i)=>[String(o.id),i])),all=arr.map(normOrder).filter(Boolean);
+if(!all.length)return say('导入失败：文件里没有订单数据（'+arr.length+' 项都不是订单）。');
+let added=0,updated=0,same=0;const touched=[];
+all.forEach(o=>{const i=idx.get(o.id);if(i===undefined){list.push(o);added++;touched.push(o)}else if((+o.ut||0)>(+list[i].ut||0)){list[i]=o;updated++;touched.push(o)}else same++});
+new Set(touched.map(sid)).forEach(k=>{const inc=new Set(all.filter(o=>sid(o)==k).map(o=>String(o.id)));list=list.filter(o=>sid(o)!=k||inc.has(String(o.id)))});
+if(meta&&meta.schemes&&meta.kind!='day'&&added+updated&&confirm('这个备份里带有价格设置，要一起恢复吗？\n（选“确定”会覆盖现在的价格设置）')){schemes=normSch(meta.schemes);popt=meta.popt||popt;saveSch()}
+save(false);
+if(touched.length){$('#day').value=(meta&&meta.kind=='day'&&meta.day)||touched.map(o=>o.date).sort().pop();$('#q').value=''}
+try{pickDay()}catch(err){console.error(err)}
+say((partial?'⚠ 文件不完整（可能传输时被截断），只救回了能读出的部分。':'')+(added+updated?`导入完成：新增 ${added} 条，更新 ${updated} 条`+(same?`，${same} 条没有变化`:'')+`。已切换到 ${$('#day').value} 的订单`:`没有需要导入的：这 ${all.length} 条订单软件里已经有了，而且没有更新`)+(partial?' 请让对方重新发一份完整的文件。':''))};
+let tpl='{客户}您好，麻烦核对一下您定制的产品：\n长：{长}{单位}\n宽：{宽}{单位}\n厚：{厚}{单位}\n高：{高}{单位}\n面料：{面料}\n颜色：{颜色}\n数量：{数量}\n确认无误请回复“确认”，我们再安排生产，谢谢！';
+try{tpl=localStorage.getItem('tpl-v1')||tpl}catch(e){}
+try{if(!localStorage.getItem('tpl-hh')){if(!tpl.includes('{高}'))tpl=tpl.includes('面料')?tpl.replace(/(.*面料)/,'高：{高}{单位}\n$1'):tpl+'\n高：{高}{单位}';localStorage.setItem('tpl-v1',tpl);localStorage.setItem('tpl-hh','1')}}catch(e){}
+{const L=tpl.split('\n'),re=/\{(长|宽|厚|高)\}/,i=L.findIndex(x=>re.test(x));if(i>=0){const R=L.filter(x=>!re.test(x));if(!tpl.includes('{尺寸}'))R.splice(i,0,'{尺寸}');tpl=R.join('\n')}}
+try{if(!localStorage.getItem('tpl-price')){if(!tpl.includes('{报价}')){const L=tpl.split('\n');L.splice(Math.max(1,L.length-1),0,'{报价}');tpl=L.join('\n')}localStorage.setItem('tpl-v1',tpl);localStorage.setItem('tpl-price','1')}}catch(e){}
+$('#tpl').value=tpl;$('#tpl').oninput=()=>{try{localStorage.setItem('tpl-v1',$('#tpl').value)}catch(e){say('模板保存失败')}side()};
+$('#cp').onclick=async()=>{const t=$('#out');try{await navigator.clipboard.writeText(t.value)}catch(e){t.select();if(!document.execCommand('copy'))return say('复制失败，请手动复制')}$('#cp').textContent='已复制';setTimeout(()=>$('#cp').textContent='复制文案',1500)};
+function preview(){if($('#fmt').value=='auto')return say('A4 请直接点“打印”预览');sheet();if(cutList.length)say('注意：第 '+[...new Set(cutList)].join('、')+' 单内容过长，会被截断');$('#pvbody').innerHTML=$('#sheet').innerHTML||'没有可打印的订单';$('#pv').style.display='block'}
+$('#prev').onclick=preview;$('#pvclose').onclick=()=>$('#pv').style.display='none';$('#pvprint').onclick=()=>$('#print').click();
+const again=()=>{if($('#pv').style.display=='block')preview()};
+function bind(c,key,get,set){$$(c).forEach(x=>{x.value=get();x.onchange=()=>{set(+x.value);try{localStorage.setItem(key,x.value)}catch(e){}$$(c).forEach(y=>y.value=x.value);if(cur)draw();again()}})}
+bind('.ts','ts-v1',()=>tsize,v=>tsize=v);bind('.fs','fs-v1',()=>fsize,v=>fsize=v);
+// continuous line tool
+let pts=null,hover=null;
+const draw0=draw;draw=()=>{draw0();if(!pts)return;const a=hover?pts.concat([hover]):pts;$('#pad').insertAdjacentHTML('beforeend',`<polyline points="${a.join(' ')}" fill="none" stroke="#146c74" stroke-width="3" pointer-events="none"/>`+pts.map((p,i)=>`<circle cx="${p[0]}" cy="${p[1]}" r="${i?5:9}" fill="${i?'#146c74':'#e8a33d'}" pointer-events="none"/>`).join(''))};
+function at(e){let p=pos(e);if(!pts)return p;const[a,b]=pts.at(-1),f=pts[0],r=+$('#rule').value;
+if(pts.length>2&&Math.hypot(p[0]-f[0],p[1]-f[1])<=25)return[...f];
+if(!r)return p;const dx=p[0]-a,dy=p[1]-b,step=r*Math.PI/180,t=Math.round(Math.atan2(dy,dx)/step)*step,c=Math.round(Math.cos(t)),d=Math.round(Math.sin(t)),n=Math.round((dx*c+dy*d)/(c*c+d*d)/10)*10;return[a+c*n,b+d*n]}
+// closing edge must obey the rule too: move the last corner into line with the start
+function square(){const r=+$('#rule').value,l=pts.at(-1),q=pts.at(-2),f=pts[0];if(!r)return;const dx=Math.abs(l[0]-f[0]),dy=Math.abs(l[1]-f[1]);if(!dx||!dy||(r==45&&dx==dy))return;
+if(l[1]==q[1])l[0]=f[0];else if(l[0]==q[0])l[1]=f[1];else pts.push([f[0],l[1]])}
+function finish(){if(!pts)return;const P=pts;pts=hover=null;if(P.length<2)return draw();
+const g='p'+Date.now();cur.shapes.push({t:'free',p:P.flat(),g});save();draw();edges(P,g)}
+function inside(x,y,P){let r=false;for(let i=0,j=P.length-1;i<P.length;j=i++){const[a,b]=P[i],[c,d]=P[j];if((b>y)!=(d>y)&&x<(c-a)*(y-b)/(d-b)+a)r=!r}return r}
+function sides(P,closed){return P.slice(1).map((q,i)=>{const p=P[i],a=[(p[0]+q[0])/2,(p[1]+q[1])/2],l=Math.hypot(q[0]-p[0],q[1]-p[1])||1;let n=[-(q[1]-p[1])/l,(q[0]-p[0])/l];const flip=closed?inside(a[0]+n[0]*3,a[1]+n[1]*3,P):n[0]*(a[0]-400)+n[1]*(a[1]-240)<0;if(flip)n=[-n[0],-n[1]];return{a,n}})}
+function edges(P,g,focus=0){const closed=P.length>3&&P[0].join()==P.at(-1).join(),n=P.length-1;
+const mids=sides(P,closed);
+$('#edges').innerHTML='<b>填边长（回车跳下一条）：</b>'+mids.map((m,i)=>`<label>边${i+1}<input data-e="${i}" inputmode="decimal"></label>`).join('');
+const marks=()=>mids.forEach((m,i)=>{if(!cur.shapes.some(s=>s.g==g&&s.e==i))$('#pad').insertAdjacentHTML('beforeend',`<text class="mark" x="${spot([...m.a,...m.n,0,0],"边1",18)[0]}" y="${spot([...m.a,...m.n,0,0],"边1",18)[1]}" text-anchor="middle" font-size="18" fill="#146c74" pointer-events="none">边${i+1}</text>`)});
+$$('[data-e]').forEach(x=>{const i=+x.dataset.e,old=cur.shapes.find(q=>q.g==g&&q.e==i);if(old)x.value=old.v.replace(/(cm|mm)$/,'');
+x.onfocus=()=>{hi=[P[i],P[i+1]];draw();marks()};x.onblur=()=>{hi=null;draw();marks()};x.oninput=()=>{const i=+x.dataset.e;cur.shapes=cur.shapes.filter(s=>!(s.g==g&&s.e==i));const v=x.value.trim();if(v)cur.shapes.push({t:'text',p:mids[i].a,...mids[i],v:/^[\d.]+$/.test(v)?v+cur.unit:v,g,e:i});save();draw();marks()};
+x.onkeydown=k=>{if(k.key=='Enter'&&!k.isComposing){const a=[...$$('[data-e]')],n=a[a.indexOf(x)+1];n?n.focus():x.blur()}}});
+marks();$(`[data-e="${focus}"]`).focus()}
+const down0=pad.onpointerdown,move0=pad.onpointermove;
+pad.onpointerdown=e=>{if(tool!='path')return down0(e);e.preventDefault();$('#edges').innerHTML='';document.activeElement.blur();const p=at(e);
+if(!pts){pts=[p];return draw()}const l=pts.at(-1);if(Math.hypot(p[0]-l[0],p[1]-l[1])<15)return finish();
+hover=null;if(pts.length>2&&p.join()==pts[0].join()){square();pts.push([...pts[0]]);return finish()}pts.push(p);draw()};
+pad.onpointermove=e=>{if(tool!='path')return move0(e);if(pts){hover=at(e);draw()}};
+const pick0=pick;pick=t=>{finish();if(t!='path')$('#edges').innerHTML='';pick0(t)};
+['#back','#done'].forEach(k=>{const f=$(k).onclick;$(k).onclick=()=>{finish();$('#edges').innerHTML='';f()}});
+const undo0=$('#undo').onclick;$('#undo').onclick=()=>{if(pts){pts.pop();if(!pts.length)pts=null;hover=null;return draw()}$('#edges').innerHTML='';undo0()};
+$('#clear').addEventListener('click',()=>{pts=hover=null;$('#edges').innerHTML='';draw()});
+const key0=onkeydown;onkeydown=e=>{if(pts&&(e.key=='Enter'||e.key=='Escape')){e.preventDefault();return finish()}if(pts&&e.key=='Backspace'){e.preventDefault();return $('#undo').click()}key0(e)};
+// move labels saved by the previous version off their lines
+list.forEach(o=>o.shapes.forEach(t=>{if(t.t!='text'||t.e===undefined||t.n)return;const l=o.shapes.find(x=>x.g==t.g&&x.t=='free');if(!l)return;const P=[];for(let i=0;i<l.p.length;i+=2)P.push([l.p[i],l.p[i+1]]);Object.assign(t,sides(P,P.length>3&&P[0].join()==P.at(-1).join())[t.e])}));
+const draw1=draw;draw=()=>{draw1();unclash($('#pad'))};
+// drag any label to move it
+let drag=null;const down1=pad.onpointerdown,move1=pad.onpointermove,up1=pad.onpointerup;
+pad.onpointerdown=e=>{const i=e.target.dataset.i;if(e.target.tagName!='text'||i===undefined||tool=='erase'||pts)return down1(e);const s=cur.shapes[i];drag={s,from:pos(e,false),o:s.o||[0,0],x:e.clientX,y:e.clientY};pad.setPointerCapture(e.pointerId)};
+pad.onpointermove=e=>{if(!drag)return move1(e);const p=pos(e,false);drag.s.o=[drag.o[0]+p[0]-drag.from[0],drag.o[1]+p[1]-drag.from[1]];draw()};
+pad.onpointerup=e=>{if(!drag)return up1(e);const d=drag;drag=null;save();
+if(d.s.e===undefined||Math.hypot(e.clientX-d.x,e.clientY-d.y)>5)return;const l=cur.shapes.find(q=>q.g==d.s.g&&q.t=='free');if(!l)return;const P=[];for(let i=0;i<l.p.length;i+=2)P.push([l.p[i],l.p[i+1]]);setTimeout(()=>edges(P,d.s.g,d.s.e))};
+// one order, several parts: parts are records that share a set id
+const sid=o=>o.set||o.id;
+const setOf=o=>list.filter(x=>sid(x)==sid(o)).sort((a,b)=>a.id<b.id?-1:1);
+const prod=o=>[o.product,o.part].filter(Boolean).join(' · ');
+// a customer with several orders the same day shares one serial number: 1-1, 1-2 ...
+const ckey=o=>(o.name||'').trim()?(o.name.trim()+'|'+(o.city||'').trim()):'#'+sid(o);
+const custOrders=o=>list.filter(x=>x===o||(x.date==o.date&&ckey(x)==ckey(o)&&filled(x))).sort((a,b)=>String(a.id)<String(b.id)?-1:1);
+function groupCust(a){return[...new Set(a.map(ckey))].flatMap(k=>a.filter(o=>ckey(o)==k))}
+function num(o,all){const keys=[...new Set(all.map(ckey))],k=ckey(o),g=all.filter(x=>ckey(x)==k);return(keys.indexOf(k)+1)+(g.length>1?'-'+(g.indexOf(o)+1):'')}
+const cnDate=d=>/^\d{4}-\d{2}-\d{2}$/.test(d)?d.replace(/(\d+)-(\d+)-(\d+)/,(m,y,mo,da)=>`${y}年${+mo}月${+da}日`)+' 周'+'日一二三四五六'[new Date(d+'T00:00:00').getDay()]:String(d||'');
+function dayLabel(r){const ds=[...new Set(r.map(o=>o.date))].sort();return ds.length<=1?cnDate(ds[0]||$('#day').value):cnDate(ds[0])+' 至 '+cnDate(ds.at(-1))}
+function pdfName(){const ds=[...new Set(shown().filter(filled).map(o=>o.date))].sort();return '生产单-'+(ds.length?ds[0]+(ds.length>1?'至'+ds.at(-1):''):$('#day').value)+($('#scope').value=='one'&&cur&&cur.name?'-'+cur.name:'')}
+// name and product belong to the whole order; fabric and colour follow when edited on the first part
+function spread(k){const p=setOf(cur);if(k=='name'||k=='city'||k=='product'||((k=='fabric'||k=='color')&&p[0]===cur))p.forEach(o=>o[k]=cur[k])}
+$$('[data-k]').forEach(e=>e.addEventListener('input',()=>{setOf(cur).forEach(o=>o.printed='');spread(e.dataset.k);save();side()}));
+function addPart(name){const o={...blank(),set:sid(cur),date:cur.date,part:name||'',unit:cur.unit,name:cur.name,city:cur.city,product:cur.product,fabric:cur.fabric,color:cur.color,dims:[...active(cur)]};cur.set=sid(cur);list.push(o);save();show(o)}
+$('.form').addEventListener('click',e=>{const d=e.target.dataset;
+if(d.c){spread(d.c);save();side()}
+else if(d.pn){cur.part=d.pn;$('[data-k=part]').value=d.pn;save();side()}
+else if(d.part){show(list.find(o=>o.id==d.part))}
+else if(d.addpart)addPart();
+else if(d.delpart){if(e.target.textContent!='再点确认'){e.target.textContent='再点确认';return}const p=setOf(cur).filter(o=>o!==cur);list=list.filter(o=>o!==cur);p.forEach(o=>o.ut=Date.now());save();show(p[0])}});
+const side0=side;side=()=>{side0();const r=shown(),full=r.filter(filled),keys=[...new Set(r.map(ckey))],p=custOrders(cur);
+$('#sum').textContent=`${$('#q').value?'搜索到':'当天'} ${new Set(full.map(ckey)).size} 位客户 · ${full.length} 单 · ${full.reduce((n,o)=>n+(+o.qty||0),0)} 件 · 未打印 ${full.filter(o=>!o.printed).length} 单`;bk();
+if(r.length)$('#list').innerHTML=keys.map((k,i)=>{const g=r.filter(o=>ckey(o)==k),o=g[0],tot=g.map(priceOf).filter(q=>q.price!=null).reduce((a,q)=>a+q.total,0);
+return`<div class="item ${g.includes(cur)?'on':''}"><div data-id="${esc(o.id)}"><b>${i+1}. ${esc(o.name||'未填客户')}</b>${o.city?' · '+esc(o.city):''}${tot?`<b class="yen" style="float:right">${fmt(tot)}</b>`:''}</div>`+g.map((x,j)=>`<div class="sub ${x===cur?'cur':''}" data-id="${esc(x.id)}"><span>${g.length>1?(i+1)+'-'+(j+1)+'　':''}${esc(x.product||'未填产品')}</span><small>${esc(sizeStr(x))}${x.shapes.length?' ✔图':''}</small><span class="bg ${x.printed?'ok':''}">${x.printed?'已打印':'未打印'}</span></div>`).join('')+'</div>'}).join('');
+if(p.length<2)return;
+const same=k=>p.every(o=>o[k]==p[0][k]);
+const block=p.map((o,i)=>[`${i+1}. ${prod(o)||'订单'+(i+1)} ×${o.qty||1}`,...dimsOf(o).map(([a,v])=>'   '+a+'：'+(v?v+o.unit:'（未填）')),...['fabric','color'].filter(k=>!same(k)).map(k=>'   '+C[k]+'：'+(o[k]||'（未填）')),...(o.note?['   备注：'+o.note]:[])].join('\n')).join('\n');
+let t=$('#tpl').value.split('\n').filter(x=>!/\{(高|备注)\}/.test(x)).join('\n');if(!t.includes('{尺寸}'))t+='\n{尺寸}';
+$('#out').value=t.replace(/\{(.+?)\}/g,(m,n)=>{if(n=='尺寸')return block;if(n=='数量')return p.reduce((a,o)=>a+(+o.qty||0),0);if(n=='产品')return p.map(prod).join('、');const k=Object.keys(F).find(k=>F[k]==n);return k=='fabric'||k=='color'?same(k)?p[0][k]||'（未填）':'见各订单':k?cur[k]||'（未填）':m})};
+// arrow keys move between boxes; a freshly entered box is selected so typing replaces it
+document.addEventListener('keydown',e=>{const el=e.target,k=e.key;if(!/^Arrow/.test(k)||e.isComposing||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
+const box=el.closest&&el.closest('.form,#edges,#tool');if(!box||!el.matches('input,select,textarea'))return;
+if(el.tagName!='SELECT'){const s=el.selectionStart,t=el.selectionEnd,n=el.value.length,all=s==0&&t==n;
+if(!all&&((k=='ArrowLeft'&&(s||t))||(k=='ArrowRight'&&(s<n))))return;
+if(el.tagName=='TEXTAREA'&&!all&&((k=='ArrowUp'&&el.value.slice(0,s).includes('\n'))||(k=='ArrowDown'&&el.value.slice(t).includes('\n'))))return}
+e.preventDefault();
+const all=[...box.querySelectorAll('input,select,textarea')].filter(x=>x.offsetParent),r=el.getBoundingClientRect(),mid=q=>q.left+q.width/2;let next;
+if(k=='ArrowLeft'||k=='ArrowRight')next=all[all.indexOf(el)+(k=='ArrowLeft'?-1:1)];
+else{const d=k=='ArrowDown'?1:-1;next=all.map(x=>[x,x.getBoundingClientRect()]).filter(([,q])=>(q.top-r.top)*d>10).sort((a,b)=>Math.abs(a[1].top-b[1].top)>10?(a[1].top-b[1].top)*d:Math.abs(mid(a[1])-mid(r))-Math.abs(mid(b[1])-mid(r)))[0]?.[0]}
+if(next){next.focus();next.select&&next.select();next.scrollIntoView({block:'nearest'})}},true);
+// alignment guides: snap to the x or y of existing corners, keeping the angle rule
+function corners(){const out=pts?pts.slice(0,-1):[];(cur?cur.shapes:[]).forEach(q=>{if(['line','rect','free'].includes(q.t)&&q.p.length<=40)for(let i=0;i<q.p.length;i+=2)out.push([q.p[i],q.p[i+1]])});return out}
+const near=(v,i)=>corners().map(c=>c[i]).filter(x=>Math.abs(x-v)<=14).sort((x,y)=>Math.abs(x-v)-Math.abs(y-v))[0];
+const at0=at;at=e=>{const p=at0(e);if(!pts){const x=near(p[0],0),y=near(p[1],1);return[x??p[0],y??p[1]]}
+if(pts.length>2&&p.join()==pts[0].join())return p;const[a,b]=pts.at(-1),x=near(p[0],0),y=near(p[1],1);
+if(!+$('#rule').value)return[x??p[0],y??p[1]];
+if(p[1]==b&&x!==undefined&&x!=a)return[x,b];if(p[0]==a&&y!==undefined&&y!=b)return[a,y];return p};
+const draw2=draw;draw=()=>{draw2();if(tool!='path'||!hover)return;const[x,y]=hover,c=corners();
+const line=q=>`<line x1="${q[0]}" y1="${q[1]}" x2="${x}" y2="${y}" stroke="#e8710a" stroke-width="1.5" stroke-dasharray="6 4" pointer-events="none"/><circle cx="${q[0]}" cy="${q[1]}" r="5" fill="none" stroke="#e8710a" stroke-width="2" pointer-events="none"/>`;
+const best=i=>c.filter(q=>q[i]==hover[i]&&q[1-i]!=hover[1-i]).sort((m,n)=>Math.abs(m[1-i]-hover[1-i])-Math.abs(n[1-i]-hover[1-i]))[0];
+$('#pad').insertAdjacentHTML('beforeend',[best(0),best(1)].filter(Boolean).map(line).join(''))};
+const move2=pad.onpointermove;pad.onpointermove=e=>{if(tool=='path'&&!pts&&!drag){hover=at(e);return draw()}move2(e)};
+pad.onpointerleave=()=>{if(hover){hover=null;draw()}};
+let hi=null;const draw3=draw;draw=()=>{draw3();const v=$('#pad');if(hi)v.insertAdjacentHTML('beforeend',`<line x1="${hi[0][0]}" y1="${hi[0][1]}" x2="${hi[1][0]}" y2="${hi[1][1]}" stroke="#f08c00" stroke-width="8" stroke-linecap="round" opacity=".75" pointer-events="none"/>`);frame(v)};
+// ===== pricing (rules taken from the price sheets; every number editable) =====
+const DEF=[{id:'bay-drop',cat:'飘窗垫',name:'飘窗垫·下坠款',kw:'下坠',mat:8,proc:25,mult:1.5,fix:20,up:15},{id:'bay-flat',cat:'飘窗垫',name:'飘窗垫·平板款',kw:'飘窗',mat:8,proc:25,mult:1.5,fix:0,up:15},{id:'sofa',cat:'沙发垫',name:'沙发垫',kw:'沙发,坐垫,靠背,扶手',mat:8,proc:25,mult:1.3,fix:20,up:15}];
+let schemes=JSON.parse(JSON.stringify(DEF)),popt={round:true};
+try{const x=JSON.parse(localStorage.getItem('schemes-v1'));if(x&&x.schemes){schemes=x.schemes;popt=x.popt||popt}}catch(e){}
+const saveSch=()=>{try{localStorage.setItem('schemes-v1',JSON.stringify({schemes,popt}))}catch(e){say('价格设置保存失败')}};
+const fmt=n=>'¥'+(+(+n).toFixed(2)),r2=v=>+(+v).toFixed(2);
+const schemeOf=o=>{const hit=schemes.find(x=>x.id==o.sc);if(hit)return hit;const t=(o.product||'')+(o.part||'');let best=null,bl=0;schemes.forEach(x=>String(x.kw||'').split(/[,，、\s]+/).filter(Boolean).forEach(k=>{if(t.includes(k)&&k.length>bl){best=x;bl=k.length}}));return best};
+function priceOf(o){const s=schemeOf(o);if(!s)return{why:'nos'};const k=o.unit=='mm'?.1:1,L=(+o.l||+o.d||0)*k,W=(+o.w||+o.hh||+o.d||0)*k,T=(+o.h||0)*k;if(!L||!W||!T)return{why:'dims',s};
+const vol=L*W*T,pieces=Math.ceil(L/100),wsrc=+o.w?'宽':+o.hh?'高':'直径',mat=vol*s.mat/10000,proc=pieces*s.proc,add=+o.adds||0,rd=v=>popt.round?Math.round(v):Math.round(v*100)/100,price=rd((mat+proc)*s.mult+(+s.fix||0)+add),q=+o.qty||1;
+return{s,L,W,T,vol,pieces,wsrc,mat,proc,add,price,list:rd(price*(1+(+s.up||0)/100)),q,total:rd(price*q)}}
+function setTotal(o){const r=custOrders(o).map(priceOf).filter(q=>q.price!=null);return{n:r.length,sum:r.reduce((a,q)=>a+q.total,0)}}
+function quote(p){const rows=p.map(o=>[o,priceOf(o)]).filter(([,q])=>q.price!=null);if(!rows.length)return'';
+if(p.length==1){const q=rows[0][1];return`报价：${fmt(q.price)}/件 × ${q.q} 件 = ${fmt(q.total)}`}
+return rows.map(([o,q])=>`${p.indexOf(o)+1}. ${prod(o)||'订单'+(p.indexOf(o)+1)}：${fmt(q.price)} × ${q.q} 件 = ${fmt(q.total)}`).join('\n')+`\n合计：${fmt(rows.reduce((a,[,q])=>a+q.total,0))}`+(rows.length<p.length?'（未计价的部件没有算入）':'')}
+const nf=v=>(+v).toLocaleString('zh-CN',{maximumFractionDigits:2}),CN=['①','②','③','④','⑤','⑥','⑦'];
+function steps(q){if(q.price==null)return'';const s=q.s,R=[];
+R.push(['材料费',`长 ${nf(q.L)} × ${q.wsrc=='宽'?'宽':'<u>'+q.wsrc+'</u>（没有宽，用'+q.wsrc+'）'} ${nf(q.W)} × 厚 ${nf(q.T)} = ${nf(q.vol)} cm³，每 1 万 cm³ 收 ${nf(s.mat)} 元`,fmt(r2(q.mat))]);
+R.push(['加工费',`长 ${nf(q.L)}cm，每满 100cm 算 1 份，共 ${q.pieces} 份，每份 ${nf(s.proc)} 元`,fmt(r2(q.proc))]);
+R.push(['乘倍率',`（${nf(r2(q.mat))} + ${nf(r2(q.proc))}）× ${nf(s.mult)}`,fmt(r2((q.mat+q.proc)*s.mult))]);
+if(+s.fix)R.push(['固定加价',`方案“${esc(s.name)}”自带`,'+ '+fmt(s.fix)]);
+if(q.add)R.push(['额外加价','订单里填的加价','+ '+fmt(q.add)]);
+return'<table class="steps">'+R.map((r,i)=>`<tr><td class="no">${CN[i]}</td><td class="nm">${r[0]}</td><td>${r[1]}</td><td class="v">${r[2]}</td></tr>`).join('')+
+`<tr class="tot"><td></td><td colspan="2">现价（报给客户的价格）${popt.round?'　<small>已取整到元</small>':''}</td><td class="v">${fmt(q.price)}</td></tr><tr><td></td><td colspan="2">原价（划线价）＝ 现价 × （1 + ${nf(s.up)}%）</td><td class="v">${fmt(q.list)}</td></tr>`+(q.q>1?`<tr><td></td><td colspan="2">× 数量 ${q.q} 件</td><td class="v">${fmt(q.total)}</td></tr>`:'')+'</table>'}
+function priceUI(){const sel=$('#scsel'),opts='<option value="">自动（按产品名称匹配）</option>'+schemes.map(s=>`<option value="${esc(s.id)}">${esc(s.name)}</option>`).join('');if(sel.dataset.sig!=opts){sel.dataset.sig=opts;sel.innerHTML=opts}sel.value=cur.sc||'';
+const p=priceOf(cur);$('#pbox').innerHTML=p.why=='nos'?'<span class="muted">没有匹配的报价方案，请在左边手动选择</span>':p.why=='dims'?`<span class="muted">方案：${esc(p.s.name)}。填好长、宽、厚后自动计价</span>`:`<span class="big">现价 ${fmt(p.price)}</span><span class="old">原价 ${fmt(p.list)}</span><small>方案：${esc(p.s.name)}</small>`;
+$('#psteps').innerHTML=steps(p);
+const t=setTotal(cur),n=custOrders(cur).length;$('#psumm').innerHTML='<span class="pt">报价</span><span>'+(p.price!=null?`<b>${fmt(p.price)}</b>/件 × ${p.q} = <b>${fmt(p.total)}</b>`:`<span class="muted">${p.why=='dims'?'填好长、宽、厚后自动计价':'没有匹配的方案，点开选择'}</span>`)+(n>1&&t.n?`　该客户合计 <b>${fmt(t.sum)}</b>`:'')+'</span>'}
+const side2=side;side=()=>{side2();priceUI();const q=quote(custOrders(cur));$('#out').value=$('#out').value.split('\n').flatMap(l=>l.includes('{报价}')?(q?[l.replace('{报价}',q)]:[]):[l]).join('\n');
+$$('#list .item').forEach(it=>{const o=list.find(x=>x.id==it.dataset.id),t=o&&setTotal(o);if(t&&t.n)it.querySelector('small:last-of-type').insertAdjacentHTML('beforeend','　<b class="yen">'+fmt(t.sum)+'</b>')})};
+const PF=[['mat','材料费','每 1 万 cm³ 收（元）','材料费 = 长×宽×厚 ÷ 10000 × 这个数'],['proc','加工费','长度每满 100cm 收（元）','长 170cm 就算 2 份'],['mult','倍率','乘几倍','（材料费 + 加工费）× 倍率'],['fix','固定加价','每件另加（元）','不管大小，每件固定加这么多'],['up','原价上浮','原价比现价高（%）','原价 = 现价 × （1 + 这个数%）']];
+const normSch=a=>{a.forEach(x=>{if(!x.cat)x.cat=/^bay/.test(x.id)?'飘窗垫':x.id=='sofa'?'沙发垫':'其他'});return a};normSch(schemes);
+let toolTab='';const QV={l:'170',w:'75',h:'6',q:'1',a:'0',sel:''};
+const catsOf=()=>[...new Set(schemes.map(x=>x.cat||'其他'))];
+function drawTabs(){const t=[...catsOf().map(c=>['q:'+c,c+'报价']),['sofa','沙发尺寸计算器'],['set','价格设置']];if(!t.some(x=>x[0]==toolTab))toolTab=t[0][0];
+$('#tabs').innerHTML=t.map(([k,n])=>`<button data-tab="${esc(k)}" class="${k==toolTab?'on':''}">${esc(n)}</button>`).join('')}
+function showPane(){drawTabs();const q=toolTab.startsWith('q:');$('#pane-quote').style.display=q?'':'none';$('#pane-sofa').style.display=toolTab=='sofa'?'':'none';$('#pane-set').style.display=toolTab=='set'?'':'none';
+if(q)renderQuote();else if(toolTab=='sofa')renderSofa();else renderPrice()}
+function openTool(t){const sc=cur&&schemeOf(cur);if(!t&&sc)t='q:'+(sc.cat||'其他');
+if(cur&&(cur.l||cur.d)&&(cur.w||cur.hh||cur.d)&&cur.h){Object.assign(QV,{l:cur.l||cur.d,w:cur.w||cur.hh||cur.d,h:cur.h,q:cur.qty||'1',a:cur.adds||'0'});if(sc)QV.sel=sc.id}
+if(t)toolTab=t;$('#tool').style.display='flex';showPane()}
+function closeTool(){$('#tool').style.display='none';side()}
+$('#tabs').onclick=e=>{const t=e.target.dataset.tab;if(t){toolTab=t;showPane()}};
+function renderQuote(){const cat=toolTab.slice(2),ss=schemes.filter(x=>(x.cat||'其他')==cat).sort((x,y)=>(+x.fix||0)-(+y.fix||0));$('#qs').innerHTML=ss.map(x=>`<option value="${esc(x.id)}">${esc(x.name)}</option>`).join('');
+if(!ss.some(x=>x.id==QV.sel))QV.sel=ss[0]?ss[0].id:'';$('#qs').value=QV.sel;['l','w','h','q','a'].forEach(k=>$('#q'+k).value=QV[k]);qcalc()}
+function qcalc(){const q=priceOf({sc:QV.sel,l:QV.l,w:QV.w,h:QV.h,qty:QV.q,adds:QV.a,unit:'cm'}),x=schemes.find(y=>y.id==QV.sel);
+$('#qout').innerHTML=q.price==null?'填好长、宽、厚后显示价格':`<b>现价 ${fmt(q.price)}</b>　划线价 ${fmt(q.list)}　× ${q.q} 件 = <b>${fmt(q.total)}</b>`;
+$('#qform').textContent=q.price==null||!x?'':`${x.name}：（材料 ${r2(q.mat)} + 加工 ${r2(q.proc)}）× ${x.mult}${+x.fix?' + '+x.fix:''}${q.add?' + 额外 '+q.add:''}`}
+$('#pane-quote').addEventListener('input',e=>{const id=e.target.id;if(id=='qs')QV.sel=e.target.value;else if(/^q[lwhqa]$/.test(id))QV[id[1]]=e.target.value;else return;qcalc()});
+$('#qfill').onclick=()=>{const cat=toolTab.slice(2);Object.assign(cur,{l:QV.l,w:QV.w,h:QV.h,qty:QV.q,adds:QV.a=='0'?'':QV.a,sc:QV.sel});if(!cur.product)cur.product=cat;cur.dims=[...new Set([...active(cur),'l','w','h'])];spread('product');save();closeTool();show(cur);say('已把尺寸和报价方案填入当前订单')};
+function renderPrice(){$('#sch').innerHTML=schemes.map((x,i)=>`<tr><td><input data-i="${i}" data-f="name" value="${esc(x.name)}"><td><input data-i="${i}" data-f="cat" list="catlist" value="${esc(x.cat||'其他')}"><td><input data-i="${i}" data-f="kw" value="${esc(x.kw)}">`+['mat','proc','mult','fix','up'].map(f=>`<td><input data-i="${i}" data-f="${f}" value="${x[f]}" inputmode="decimal">`).join('')+`<td><button data-del="${i}">删除</button></tr>`).join('');$('#pround').checked=popt.round}
+$('#toolbtn').onclick=()=>openTool();$('#tclose').onclick=closeTool;
+$('#sch').oninput=e=>{const{i,f}=e.target.dataset;if(i===undefined)return;schemes[i][f]=['name','kw','cat'].includes(f)?e.target.value:(parseFloat(e.target.value)||0);saveSch();if(f=='cat'||f=='name')drawTabs()};
+$('#sch').onclick=e=>{const i=e.target.dataset.del;if(i!==undefined&&confirm('删除这个报价方案？')){schemes.splice(+i,1);saveSch();showPane()}};
+$('#schadd').onclick=()=>{schemes.push({id:'c'+Date.now(),name:'新方案',cat:'其他',kw:'',mat:8,proc:25,mult:1.5,fix:0,up:15});saveSch();showPane()};
+$('#schreset').onclick=()=>{if(confirm('恢复成价格表里的默认方案？你改过的数字会丢失。')){schemes=normSch(JSON.parse(JSON.stringify(DEF)));saveSch();showPane()}};
+$('#pround').onchange=()=>{popt.round=$('#pround').checked;saveSch()};
+// ===== sofa size calculator (same rules as the 沙发尺寸计算器 sheet; deductions editable) =====
+const SF={A:204,B:63,C:8,D:10,E:10,F:30,G:30,k:1,arm:2,ns:2,nb:2};try{Object.assign(SF,JSON.parse(localStorage.getItem('sofa-v1')||'{}'))}catch(e){}
+const SFL=[['A','沙发总长'],['B','沙发总宽（深）'],['C','扶手厚'],['D','靠背厚'],['E','底垫厚'],['F','扶手高'],['G','靠背高'],['k','长度扣减扶手个数'],['arm','扶手数量'],['ns','坐垫分几块'],['nb','靠背分几块']];
+const r1=v=>Math.round(v*10)/10;
+function sofaParts(){const n=x=>+SF[x]||0,ns=Math.max(1,Math.round(n('ns'))),nb=Math.max(1,Math.round(n('nb'))),L=n('A')-n('k')*n('C'),W=n('B')-n('D'),nm=(c,x)=>c>1?`${x}（分${c}块，每块）`:x;
+return[{part:'扶手',dims:['l','h','hh'],l:r1(n('B')),h:n('C'),hh:n('F'),qty:n('arm')},{part:nm(ns,'坐垫'),dims:['l','w','h'],l:r1(L/ns),w:r1(W),h:n('E'),qty:ns},{part:nm(nb,'靠背'),dims:['l','h','hh'],l:r1(L/nb),h:n('D'),hh:n('G'),qty:nb}]}
+function renderSofa(){$('#sfout').innerHTML=sofaParts().map(p=>{const q=priceOf({...p,product:'沙发垫',unit:'cm'});return`<tr><td><b>${esc(p.part)}</b><td>${p.l}<td>${p.w??'–'}<td>${p.h}<td>${p.hh??'–'}<td>${p.qty}<td>${q.price!=null?fmt(q.price):'—'}</tr>`}).join('')}
+$('#sfin').innerHTML=SFL.map(([k,n])=>`<label>${n}<input data-sf="${k}" value="${SF[k]}" inputmode="decimal"></label>`).join('');
+$('#sfin').oninput=e=>{const k=e.target.dataset.sf;if(!k)return;SF[k]=parseFloat(e.target.value)||0;try{localStorage.setItem('sofa-v1',JSON.stringify(SF))}catch(x){}renderSofa()};
+function openSofa(){openTool('sofa')}
+$('.form').addEventListener('click',e=>{const a=e.target.dataset.act;if(a=='sofa')openSofa();else if(a=='tool')openTool()});
+$('#sfgo').onclick=()=>{const items=sofaParts(),empty=!DIM.some(k=>cur[k])&&!cur.shapes.length&&!cur.note,
+base={name:cur.name,city:cur.city,fabric:cur.fabric,color:cur.color,unit:'cm',date:cur.date},t=Date.now();let first;
+items.forEach((it,i)=>{let o;if(i==0&&empty)o=cur;else{o={...blank(),...base,id:t+String(i).padStart(2,'0')+'s'+Math.random().toString(36).slice(2,5)};list.push(o)}
+Object.assign(o,base,{product:'沙发垫·'+it.part,part:'',set:'',dims:it.dims,l:'',w:'',h:'',hh:'',d:'',qty:String(it.qty)},Object.fromEntries(it.dims.map(d=>[d,String(it[d])])));first=first||o});
+save();closeTool();show(first);say('已生成 '+items.length+' 个订单（同一个客户，打印时共用一个序号），请核对尺寸')};
+$('#sendday').onclick=()=>{const day=$('#day').value,r=list.filter(o=>o.date==day&&filled(o));if(!r.length)return say('这一天还没有订单可导出');
+download(JSON.stringify([...r,{_meta:true,v:2,kind:'day',day}]),'订单交接-'+day+'.json');say(`已导出 ${day} 的 ${new Set(r.map(sid)).size} 单。把文件发给打单同事，他点“导入订单”就能看到`)};
+
+$('#pastebtn').onclick=()=>{$('#pasteimp').style.display='flex';$('#pastebox').value='';$('#pastebox').focus()};$('#pastex').onclick=()=>$('#pasteimp').style.display='none';
+$('#pastego').onclick=()=>{const t=$('#pastebox').value;if(!t.trim())return;$('#pasteimp').style.display='none';importText(t,new TextEncoder().encode(t))};
+addEventListener('dragover',e=>e.preventDefault());addEventListener('drop',e=>{e.preventDefault();const f=e.dataTransfer&&e.dataTransfer.files[0];if(f)f.arrayBuffer().then(b=>importBuf(new Uint8Array(b))).catch(()=>say('导入失败：读取文件出错'))});
+// Enter moves to the next box in the price tool; Esc / clicking the dark area closes any dialog
+$('#tool').addEventListener('keydown',e=>{const el=e.target;if(e.key!='Enter'||e.isComposing||el.tagName!='INPUT')return;e.preventDefault();const a=[...$('#tool').querySelectorAll('input,select')].filter(x=>x.offsetParent),n=a[a.indexOf(el)+1];if(n){n.focus();n.select&&n.select()}});
+const dlgs=[['#tool',closeTool],['#clean',()=>$('#clean').style.display='none'],['#help',()=>$('#help').style.display='none'],['#pasteimp',()=>$('#pasteimp').style.display='none'],['#pv',()=>$('#pv').style.display='none']];
+dlgs.forEach(([k,f])=>$(k).addEventListener('mousedown',e=>{if(e.target===$(k))f()}));
+addEventListener('keydown',e=>{if(e.key!='Escape')return;const o=dlgs.find(([k])=>$(k).style.display&&$(k).style.display!='none');if(o)o[1]()});
+// two windows open at once: pick up the other window's changes instead of overwriting them
+addEventListener('storage',e=>{if(e.key!=KEY||!e.newValue)return;try{const nl=JSON.parse(e.newValue);if(!Array.isArray(nl))return;const id=cur&&cur.id;list=nl;cur=list.find(o=>String(o.id)==String(id));if(cur)show(cur);else pickDay();say('另一个窗口改了订单，已自动同步')}catch(x){}});
+try{if(!localStorage.getItem('mig-parts')){list.forEach(o=>{if(o.part){o.product=prod(o);o.part=''}o.set=''});save(false);localStorage.setItem('mig-parts','1')}}catch(e){}
+function toast(t){let e=$('#toast');if(!e){e=document.createElement('div');e.id='toast';document.body.appendChild(e)}e.textContent=t;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',10000)}
+$('#pdfbtn').onclick=()=>{toast('接下来在打印窗口里，把“打印机”选成“另存为 PDF”（或 Microsoft Print to PDF），再点保存。文件名已经带好日期。');setTimeout(()=>$('#print').click(),200)};
+// backup reminder, help, first-use marker
+try{if(!localStorage.getItem('first-use'))localStorage.setItem('first-use',Date.now())}catch(e){}
+function bk(){let t=0;try{t=+localStorage.getItem('last-backup')||+localStorage.getItem('first-use')||Date.now()}catch(e){}const d=Math.floor((Date.now()-t)/864e5);
+$('#bk').innerHTML=list.some(filled)&&d>=7?`<div class="warn">已 ${d} 天没有备份<button id="bknow">立即备份</button></div>`:'';if($('#bknow'))$('#bknow').onclick=()=>$('#exp').click()}
+$('#helpbtn').onclick=()=>$('#help').style.display='flex';$('#help').onclick=e=>{if(e.target.id=='help'||e.target.id=='hx')$('#help').style.display='none'};
+// order cleanup: archive to a file first, remove, allow one undo; optionally automatic at start-up
+let cfg={days:90,only:true,auto:false};try{Object.assign(cfg,JSON.parse(localStorage.getItem('clean-v1')||'{}'))}catch(e){}
+const saveCfg=()=>{try{localStorage.setItem('clean-v1',JSON.stringify(cfg))}catch(e){}};
+function cutoff(){const d=new Date();d.setDate(d.getDate()-cfg.days);return new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10)}
+function toClean(){const c=cutoff(),keys=new Set(list.map(sid));return[...keys].flatMap(k=>{const p=list.filter(o=>sid(o)==k);return p.every(o=>(o.date||'9999')<c&&(!cfg.only||o.printed))?p:[]})}
+function trash(){try{return JSON.parse(localStorage.getItem('trash-v1'))}catch(e){return null}}
+function cinfo(){const t=toClean(),n=new Set(t.map(sid)).size,all=new Set(list.map(sid)).size,d=t.map(o=>o.date).sort()[0];
+$('#cinfo').textContent=n?`将清理 ${n} 单（最早 ${d}），保留 ${all-n} 单。`:`没有符合条件的订单（共 ${all} 单）。`;$('#cgo').disabled=!n;
+const tr=trash();$('#cundo').style.display=tr?'':'none';if(tr)$('#cundo').textContent=`撤销上次清理（${new Set(tr.orders.map(sid)).size} 单，${tr.at}）`}
+function runClean(){const t=toClean();if(!t.length)return 0;download(JSON.stringify(t),'订单归档-'+today()+'.json');
+try{localStorage.setItem('trash-v1',JSON.stringify({at:today(),orders:t}))}catch(e){say('提示：无法保存撤销记录，请用刚下载的归档文件找回')}
+const ids=new Set(t.map(o=>o.id));list=list.filter(o=>!ids.has(o.id));save(false);return new Set(t.map(sid)).size}
+function openClean(){$('#cdays').value=cfg.days;$('#conly').checked=cfg.only;$('#cauto').checked=cfg.auto;cinfo();$('#clean').style.display='flex'}
+$('#cleanbtn').onclick=openClean;$('#cx').onclick=()=>$('#clean').style.display='none';
+$('#cdays').onchange=()=>{cfg.days=+$('#cdays').value;saveCfg();cinfo()};$('#conly').onchange=()=>{cfg.only=$('#conly').checked;saveCfg();cinfo()};$('#cauto').onchange=()=>{cfg.auto=$('#cauto').checked;saveCfg()};
+$('#cgo').onclick=()=>{const n=runClean();cinfo();say(`已清理 ${n} 单，归档文件已保存到“下载”文件夹`);cur=null;pickDay()};
+$('#cundo').onclick=()=>{const tr=trash();if(!tr)return;const have=new Set(list.map(o=>o.id));list.push(...tr.orders.filter(o=>!have.has(o.id)));try{localStorage.removeItem('trash-v1')}catch(e){}save();cinfo();say('已撤销清理');cur=list[0];pickDay()};
+if(cfg.auto){const n=runClean();if(n)setTimeout(()=>say(`已自动清理 ${n} 单，归档文件已保存到“下载”文件夹`),300)}
+$('#day').value=today();pickDay();
+</script></body></html>
